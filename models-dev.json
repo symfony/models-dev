@@ -2885,7 +2885,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -2919,7 +2919,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -2953,7 +2953,7 @@
         "description": "Tiny GPT-4.1 option for classification, routing, and very high-volume tasks",
         "family": "gpt-nano",
         "id": "gpt-4.1-nano",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -2986,7 +2986,7 @@
         "description": "Omni-era GPT for multimodal chat, practical coding, and general assistants",
         "family": "gpt",
         "id": "gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -4842,7 +4842,7 @@
         "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
         "family": "o",
         "id": "o3",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -6353,7 +6353,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -6387,7 +6387,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -6421,7 +6421,7 @@
         "description": "Omni-era GPT for multimodal chat, practical coding, and general assistants",
         "family": "gpt",
         "id": "gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -6454,7 +6454,7 @@
         "description": "Small omni GPT for cheap multimodal assistance and production-scale traffic",
         "family": "gpt-mini",
         "id": "gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -14893,7 +14893,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -14928,7 +14928,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -14962,7 +14962,7 @@
         "description": "Tiny GPT-4.1 option for classification, routing, and very high-volume tasks",
         "family": "gpt-nano",
         "id": "gpt-4.1-nano",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -14996,7 +14996,7 @@
         "description": "Omni-era GPT for multimodal chat, practical coding, and general assistants",
         "family": "gpt",
         "id": "gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -17657,7 +17657,7 @@
         "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
         "family": "o",
         "id": "o3",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -17702,7 +17702,7 @@
         "description": "Fast o-series model for compact reasoning, coding, and tool use",
         "family": "o-mini",
         "id": "o4-mini",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -20045,7 +20045,6 @@
         "last_updated": "2026-02-14",
         "limit": {
           "context": 262144,
-          "input": 224000,
           "output": 131072
         },
         "modalities": {
@@ -22177,7 +22176,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "openai/gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -22212,7 +22211,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "openai/gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1000000,
@@ -22247,7 +22246,7 @@
         "description": "Omni-era GPT for multimodal chat, practical coding, and general assistants",
         "family": "gpt",
         "id": "openai/gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -22281,7 +22280,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "openai/gpt-4o-2024-05-13",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-05-13",
         "limit": {
           "context": 128000,
@@ -22315,7 +22314,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "openai/gpt-4o-2024-08-06",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -22349,7 +22348,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "openai/gpt-4o-2024-11-20",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-11-20",
         "limit": {
           "context": 128000,
@@ -22383,7 +22382,7 @@
         "description": "Small omni GPT for cheap multimodal assistance and production-scale traffic",
         "family": "gpt-mini",
         "id": "openai/gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -23840,7 +23839,7 @@
         "interleaved": {
           "field": "reasoning_details"
         },
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-06-10",
         "limit": {
           "context": 200000,
@@ -26989,6 +26988,52 @@
         "temperature": true,
         "tool_call": true
       },
+      "glm-5.4": {
+        "attachment": true,
+        "canonical_model_id": "zhipuai/glm-5.4",
+        "cost": {
+          "cache_read": 0.28,
+          "input": 1.4,
+          "output": 4.4
+        },
+        "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
+        "family": "glm",
+        "id": "glm-5.4",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-11-23",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GLM-5.4",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-11-23",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "kimi-k3": {
         "attachment": true,
         "canonical_model_id": "moonshotai/kimi-k3",
@@ -29184,6 +29229,99 @@
         "temperature": false,
         "tool_call": true
       },
+      "MiniMax/MiniMax-M4": {
+        "attachment": true,
+        "canonical_model_id": "minimax/MiniMax-M4",
+        "cost": {
+          "cache_read": 0.044906,
+          "input": 0.748432,
+          "output": 2.99373
+        },
+        "description": "MiniMax flagship natively multimodal model for long-horizon coding and agentic tasks",
+        "family": "minimax-m",
+        "id": "MiniMax/MiniMax-M4",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-12-03",
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "MiniMax-M4",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-03",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "ZHIPU/GLM-5.3": {
+        "attachment": false,
+        "canonical_model_id": "zhipuai/glm-5.3",
+        "cost": {
+          "cache_read": 0.299373,
+          "input": 1.197492,
+          "output": 4.191221
+        },
+        "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
+        "family": "glm",
+        "id": "ZHIPU/GLM-5.3",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-08-14",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GLM-5.3",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-08-14",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "ZHIPU/GLM-5.3-Flash": {
         "attachment": true,
         "canonical_model_id": "zhipuai/glm-5.3-flash",
@@ -29228,6 +29366,53 @@
           }
         ],
         "release_date": "2026-08-26",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "ZHIPU/GLM-5.3-FlashX": {
+        "attachment": true,
+        "canonical_model_id": "zhipuai/glm-5.3-flashx",
+        "cost": {
+          "cache_read": 0.085321,
+          "input": 0.299373,
+          "output": 1.047805
+        },
+        "description": "High-speed GLM-5.3-Flash serving option for coding and agent workflows",
+        "family": "glm-flash",
+        "id": "ZHIPU/GLM-5.3-FlashX",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-09-18",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GLM-5.3-FlashX",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-09-18",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -29954,6 +30139,83 @@
             ]
           }
         ],
+        "release_date": "2026-10-23",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "kimi/kimi-k3": {
+        "attachment": true,
+        "canonical_model_id": "moonshotai/kimi-k3",
+        "cost": {
+          "cache_read": 0.299373,
+          "input": 2.99373,
+          "output": 14.968648
+        },
+        "description": "Multimodal Kimi model with 1M context and always-on thinking for long-horizon agent work",
+        "family": "kimi",
+        "id": "kimi/kimi-k3",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-07-16",
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Kimi K3",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [],
+        "release_date": "2026-07-16",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "kimi/kimi-k3.1-pro": {
+        "attachment": true,
+        "canonical_model_id": "moonshotai/kimi-k3.1-pro",
+        "cost": {
+          "cache_read": 0.194592,
+          "input": 1.945924,
+          "output": 10.178681
+        },
+        "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
+        "family": "kimi-pro",
+        "id": "kimi/kimi-k3.1-pro",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-10-23",
+        "limit": {
+          "context": 1048576,
+          "input": 1048576,
+          "output": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Kimi K3.1 Pro",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [],
         "release_date": "2026-10-23",
         "structured_output": true,
         "temperature": false,
@@ -31731,6 +31993,53 @@
         "temperature": true,
         "tool_call": true
       },
+      "stepfun/step-5": {
+        "attachment": true,
+        "canonical_model_id": "stepfun/step-5",
+        "cost": {
+          "cache_read": 0.104781,
+          "input": 1.047805,
+          "output": 2.99373
+        },
+        "description": "StepFun's flagship model for agentic work, coding and professional tasks, with native text, image and video input and a 1M-token context window",
+        "family": "step",
+        "id": "stepfun/step-5",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-12-01",
+        "limit": {
+          "context": 1048576,
+          "input": 1048576,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Step 5",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high"
+            ]
+          }
+        ],
+        "release_date": "2026-12-01",
+        "temperature": true,
+        "tool_call": true
+      },
       "tongyi-intent-detect-v3": {
         "attachment": false,
         "cost": {
@@ -32766,6 +33075,53 @@
           }
         ],
         "release_date": "2026-08-14",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "glm-5.4": {
+        "attachment": true,
+        "canonical_model_id": "zhipuai/glm-5.4",
+        "cost": {
+          "cache_read": 0,
+          "cache_write": 0,
+          "input": 0,
+          "output": 0
+        },
+        "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
+        "family": "glm",
+        "id": "glm-5.4",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-11-23",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GLM-5.4",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-11-23",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -33969,6 +34325,53 @@
           }
         ],
         "release_date": "2026-08-14",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "glm-5.4": {
+        "attachment": true,
+        "canonical_model_id": "zhipuai/glm-5.4",
+        "cost": {
+          "cache_read": 0,
+          "cache_write": 0,
+          "input": 0,
+          "output": 0
+        },
+        "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
+        "family": "glm",
+        "id": "glm-5.4",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-11-23",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GLM-5.4",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-11-23",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -39118,8 +39521,8 @@
         "knowledge": "2026-05",
         "last_updated": "2026-09-28",
         "limit": {
-          "context": 500000,
-          "output": 500000
+          "context": 524288,
+          "output": 524288
         },
         "modalities": {
           "input": [
@@ -44590,8 +44993,8 @@
         "knowledge": "2026-05",
         "last_updated": "2026-09-28",
         "limit": {
-          "context": 500000,
-          "output": 500000
+          "context": 524288,
+          "output": 524288
         },
         "modalities": {
           "input": [
@@ -47733,7 +48136,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "openai/gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -47763,7 +48166,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "openai/gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -48010,7 +48413,7 @@
         "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
         "family": "o",
         "id": "openai/o3",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -48050,7 +48453,7 @@
         "description": "Smaller o-series reasoner for economical coding, math, and planning tasks",
         "family": "o-mini",
         "id": "openai/o3-mini",
-        "knowledge": "2024-05",
+        "knowledge": "2023-10",
         "last_updated": "2025-01-29",
         "limit": {
           "context": 200000,
@@ -48088,7 +48491,7 @@
         "description": "Fast o-series model for compact reasoning, coding, and tool use",
         "family": "o-mini",
         "id": "openai/o4-mini",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -51868,7 +52271,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -51903,7 +52306,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -51938,7 +52341,7 @@
         "description": "Tiny GPT-4.1 option for classification, routing, and very high-volume tasks",
         "family": "gpt-nano",
         "id": "gpt-4.1-nano",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -51973,7 +52376,7 @@
         "description": "Omni-era GPT for multimodal chat, practical coding, and general assistants",
         "family": "gpt",
         "id": "gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -52008,7 +52411,7 @@
         "description": "Small omni GPT for cheap multimodal assistance and production-scale traffic",
         "family": "gpt-mini",
         "id": "gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -56577,7 +56980,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -56612,7 +57015,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -56647,7 +57050,7 @@
         "description": "Tiny GPT-4.1 option for classification, routing, and very high-volume tasks",
         "family": "gpt-nano",
         "id": "gpt-4.1-nano",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -56682,7 +57085,7 @@
         "description": "Omni-era GPT for multimodal chat, practical coding, and general assistants",
         "family": "gpt",
         "id": "gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -56717,7 +57120,7 @@
         "description": "Small omni GPT for cheap multimodal assistance and production-scale traffic",
         "family": "gpt-mini",
         "id": "gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -65752,7 +66155,7 @@
         "attachment": false,
         "canonical_model_id": "amazon/ergo-1.0",
         "cost": {
-          "cache_read": 0.085,
+          "cache_read": 0.030005,
           "input": 0.85,
           "output": 2.65
         },
@@ -66047,6 +66450,52 @@
         "reasoning": true,
         "reasoning_options": [],
         "release_date": "2026-09-02",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "Qwen/Qwen4-35B-A3B-TEE": {
+        "attachment": true,
+        "canonical_model_id": "alibaba/qwen4-35b-a3b",
+        "cost": {
+          "cache_read": 0.003,
+          "input": 0.04,
+          "output": 0.25
+        },
+        "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+        "family": "qwen",
+        "id": "Qwen/Qwen4-35B-A3B-TEE",
+        "last_updated": "2026-12-04",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Qwen4 35B A3B TEE",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "toggle"
+          },
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "xhigh"
+            ]
+          }
+        ],
+        "release_date": "2026-12-04",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -66385,22 +66834,21 @@
         "temperature": true,
         "tool_call": true
       },
-      "deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE": {
+      "google/gemma-4-26B-A4B-it-TEE": {
         "attachment": true,
-        "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017",
+        "canonical_model_id": "google/gemma-4-26b-a4b-it",
         "cost": {
-          "cache_read": 0.025,
-          "input": 0.25,
-          "output": 1.07
+          "cache_read": 0.004,
+          "input": 0.04,
+          "output": 0.15
         },
-        "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
-        "family": "deepseek-flash",
-        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE",
-        "knowledge": "2025-05",
-        "last_updated": "2026-10-17",
+        "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
+        "family": "gemma",
+        "id": "google/gemma-4-26B-A4B-it-TEE",
+        "last_updated": "2026-04-02",
         "limit": {
-          "context": 1048576,
-          "output": 393216
+          "context": 262144,
+          "output": 65536
         },
         "modalities": {
           "input": [
@@ -66411,23 +66859,15 @@
             "text"
           ]
         },
-        "name": "DeepSeek V4.1 Flash 1017 TEE",
+        "name": "Gemma 4 26B A4B IT TEE",
         "open_weights": true,
         "reasoning": true,
         "reasoning_options": [
           {
             "type": "toggle"
-          },
-          {
-            "type": "effort",
-            "values": [
-              "low",
-              "high",
-              "max"
-            ]
           }
         ],
-        "release_date": "2026-10-17",
+        "release_date": "2026-04-02",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -66554,7 +66994,7 @@
         "attachment": true,
         "canonical_model_id": "moonshotai/kimi-k3",
         "cost": {
-          "cache_read": 0.185,
+          "cache_read": 0.140045,
           "input": 1.85,
           "output": 9.5
         },
@@ -66631,6 +67071,52 @@
           }
         ],
         "release_date": "2026-08-14",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "thinkingmachines/Inkling-2-Mini-TEE": {
+        "attachment": true,
+        "canonical_model_id": "thinkingmachines/inkling-2-mini",
+        "cost": {
+          "cache_read": 0.0035,
+          "input": 0.035,
+          "output": 0.14
+        },
+        "description": "Looped MoE reasoning model (26.4B total, 3.4B active) for agentic coding, vision, and knowledge work",
+        "family": "inkling-mini",
+        "id": "thinkingmachines/Inkling-2-Mini-TEE",
+        "last_updated": "2026-11-20",
+        "limit": {
+          "context": 262144,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Inkling 2 Mini TEE",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "minimal",
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-11-20",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -70647,7 +71133,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "openai/gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -70686,7 +71172,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "openai/gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -70725,7 +71211,7 @@
         "description": "Tiny GPT-4.1 option for classification, routing, and very high-volume tasks",
         "family": "gpt-nano",
         "id": "openai/gpt-4.1-nano",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1000000,
@@ -70763,7 +71249,7 @@
         "description": "Omni-era GPT for multimodal chat, practical coding, and general assistants",
         "family": "gpt",
         "id": "openai/gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -70802,7 +71288,7 @@
         "description": "Small omni GPT for cheap multimodal assistance and production-scale traffic",
         "family": "gpt-mini",
         "id": "openai/gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -72054,7 +72540,7 @@
         "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
         "family": "o",
         "id": "openai/o3",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -72103,7 +72589,7 @@
         "description": "Smaller o-series reasoner for economical coding, math, and planning tasks",
         "family": "o-mini",
         "id": "openai/o3-mini",
-        "knowledge": "2024-05",
+        "knowledge": "2023-10",
         "last_updated": "2025-01-29",
         "limit": {
           "context": 200000,
@@ -72150,7 +72636,7 @@
         "description": "Fast o-series model for compact reasoning, coding, and tool use",
         "family": "o-mini",
         "id": "openai/o4-mini",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -80620,7 +81106,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -80655,7 +81141,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -80690,7 +81176,7 @@
         "description": "Small omni GPT for cheap multimodal assistance and production-scale traffic",
         "family": "gpt-mini",
         "id": "gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -83846,7 +84332,7 @@
         "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
         "family": "o",
         "id": "o3",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -87380,7 +87866,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -87415,7 +87901,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -87450,7 +87936,7 @@
         "description": "Tiny GPT-4.1 option for classification, routing, and very high-volume tasks",
         "family": "gpt-nano",
         "id": "gpt-4.1-nano",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -87485,7 +87971,7 @@
         "description": "Omni-era GPT for multimodal chat, practical coding, and general assistants",
         "family": "gpt",
         "id": "gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -87520,7 +88006,7 @@
         "description": "Small omni GPT for cheap multimodal assistance and production-scale traffic",
         "family": "gpt-mini",
         "id": "gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -90097,6 +90583,50 @@
         "temperature": false,
         "tool_call": false
       },
+      "qwen4-35b-a3b": {
+        "attachment": true,
+        "canonical_model_id": "alibaba/qwen4-35b-a3b",
+        "cost": {
+          "cache_read": 0.003,
+          "input": 0.061,
+          "output": 0.368
+        },
+        "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+        "family": "qwen",
+        "id": "qwen4-35b-a3b",
+        "last_updated": "2026-12-04",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Qwen4 35B-A3B",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "high",
+              "xhigh"
+            ]
+          }
+        ],
+        "release_date": "2026-12-04",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "voxtral-small-2507": {
         "attachment": true,
         "canonical_model_id": "mistral/voxtral-small-24b-2507",
@@ -91824,7 +92354,7 @@
         "description": "Small omni GPT for cheap multimodal assistance and production-scale traffic",
         "family": "gpt-mini",
         "id": "openai/gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -104156,7 +104686,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "openai-gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -104190,7 +104720,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "openai-gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -104224,7 +104754,7 @@
         "description": "Compact GPT model for low-latency assistance and high-volume workloads",
         "family": "gpt-mini",
         "id": "openai-gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -105621,7 +106151,7 @@
         "description": "O-series reasoning model for hard analysis, math, coding, and planning",
         "family": "o",
         "id": "openai-o1",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-12-05",
         "limit": {
           "context": 200000,
@@ -105665,7 +106195,7 @@
         "description": "O-series reasoning model for hard analysis, math, coding, and planning",
         "family": "o",
         "id": "openai-o3",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -105709,7 +106239,7 @@
         "description": "O-series reasoning model for hard analysis, math, coding, and planning",
         "family": "o-mini",
         "id": "openai-o3-mini",
-        "knowledge": "2024-05",
+        "knowledge": "2023-10",
         "last_updated": "2025-01-29",
         "limit": {
           "context": 200000,
@@ -111481,7 +112011,7 @@
         "open_weights": false,
         "reasoning": false,
         "release_date": "2023-03-01",
-        "structured_output": false,
+        "structured_output": true,
         "temperature": true,
         "tool_call": true
       },
@@ -111495,7 +112025,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "gpt-4",
-        "knowledge": "2023-11",
+        "knowledge": "2023-12",
         "last_updated": "2024-04-09",
         "limit": {
           "context": 8191,
@@ -111528,7 +112058,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -111563,7 +112093,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -111598,7 +112128,7 @@
         "description": "Tiny GPT-4.1 option for classification, routing, and very high-volume tasks",
         "family": "gpt-nano",
         "id": "gpt-4.1-nano",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -111633,7 +112163,7 @@
         "description": "Omni-era GPT for multimodal chat, practical coding, and general assistants",
         "family": "gpt",
         "id": "gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -111668,7 +112198,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "gpt-4o-2024-08-06",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -111703,7 +112233,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "gpt-4o-2024-11-20",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-11-20",
         "limit": {
           "context": 128000,
@@ -111738,7 +112268,7 @@
         "description": "Small omni GPT for cheap multimodal assistance and production-scale traffic",
         "family": "gpt-mini",
         "id": "gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -114189,6 +114719,7 @@
           "cache_write": 1.99998,
           "context_over_200k": {
             "cache_read": 0.99999,
+            "cache_write": 4.00002,
             "input": 4.00002,
             "output": 12.00002
           },
@@ -114197,6 +114728,7 @@
           "tiers": [
             {
               "cache_read": 0.99999,
+              "cache_write": 4.00002,
               "input": 4.00002,
               "output": 12.00002,
               "tier": {
@@ -114725,8 +115257,8 @@
         "attachment": true,
         "canonical_model_id": "moonshotai/kimi-k2.6",
         "cost": {
-          "input": 0.64962,
-          "output": 3.2481
+          "input": 0.64806,
+          "output": 3.240301
         },
         "description": "Multimodal Kimi workhorse for agent loops, coding tasks, and visual context",
         "family": "kimi",
@@ -115697,8 +116229,8 @@
         "attachment": true,
         "canonical_model_id": "mistral/ministral-3-14b-instruct-2512",
         "cost": {
-          "input": 0.32481,
-          "output": 0.43308
+          "input": 0.32403,
+          "output": 0.43204
         },
         "description": "Open vision-language model for efficient local deployment, instruction following, and tool use",
         "family": "ministral",
@@ -116829,7 +117361,7 @@
         "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
         "family": "o",
         "id": "o3",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -116873,7 +117405,7 @@
         "description": "High-effort o3 tier for difficult technical reasoning and careful answers",
         "family": "o-pro",
         "id": "o3-pro",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-06-10",
         "limit": {
           "context": 200000,
@@ -117355,8 +117887,8 @@
         "attachment": false,
         "canonical_model_id": "alibaba/qwen3-coder-next",
         "cost": {
-          "input": 0.162405,
-          "output": 0.86616
+          "input": 0.162015,
+          "output": 0.86408
         },
         "description": "Open-weight Qwen coding model for agents, repository edits, and multi-turn tool use",
         "family": "qwen-coder",
@@ -117917,8 +118449,9 @@
         "attachment": true,
         "canonical_model_id": "perplexity/sonar",
         "cost": {
-          "input": 1,
-          "output": 1
+          "cache_read": 0.0625,
+          "input": 0.25,
+          "output": 2.5
         },
         "description": "Fast web-grounded Sonar for current answers, citations, and lightweight retrieval",
         "family": "sonar",
@@ -117950,9 +118483,9 @@
         "attachment": false,
         "canonical_model_id": "perplexity/sonar-deep-research",
         "cost": {
-          "input": 2,
-          "output": 8,
-          "reasoning": 3
+          "cache_read": 0.0625,
+          "input": 0.25,
+          "output": 2.5
         },
         "description": "Sonar search model for autonomous research and citation-backed long-form reports",
         "family": "sonar-deep-research",
@@ -117994,8 +118527,9 @@
         "attachment": true,
         "canonical_model_id": "perplexity/sonar-pro",
         "cost": {
-          "input": 3,
-          "output": 15
+          "cache_read": 0.0625,
+          "input": 0.25,
+          "output": 2.5
         },
         "description": "Deeper Sonar search model with broader retrieval and stronger synthesis",
         "family": "sonar-pro",
@@ -118027,8 +118561,9 @@
         "attachment": true,
         "canonical_model_id": "perplexity/sonar-reasoning-pro",
         "cost": {
-          "input": 2,
-          "output": 8
+          "cache_read": 0.0625,
+          "input": 0.25,
+          "output": 2.5
         },
         "description": "Web-grounded Sonar for multi-step research questions that need cited reasoning",
         "family": "sonar-reasoning-pro",
@@ -119224,6 +119759,7 @@
           "cache_write": 1.99998,
           "context_over_200k": {
             "cache_read": 0.99999,
+            "cache_write": 4.00002,
             "input": 4.00002,
             "output": 12.00002
           },
@@ -119232,6 +119768,7 @@
           "tiers": [
             {
               "cache_read": 0.99999,
+              "cache_write": 4.00002,
               "input": 4.00002,
               "output": 12.00002,
               "tier": {
@@ -122094,7 +122631,7 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen4-35b-a3b",
         "cost": {
-          "cache_read": 0.057,
+          "cache_read": 0.0028,
           "input": 0.057,
           "output": 0.339
         },
@@ -122103,8 +122640,8 @@
         "id": "qwen4-35b-a3b",
         "last_updated": "2026-12-04",
         "limit": {
-          "context": 1000000,
-          "output": 131072
+          "context": 131072,
+          "output": 33792
         },
         "modalities": {
           "input": [
@@ -122131,8 +122668,8 @@
             ]
           },
           {
-            "max": 131072,
-            "min": 1,
+            "max": 32768,
+            "min": 1024,
             "type": "budget_tokens"
           }
         ],
@@ -125298,7 +125835,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "openai/gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -130981,7 +131518,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -132478,7 +133015,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -145313,7 +145850,7 @@
         "description": "Omni-era GPT for multimodal chat, practical coding, and general assistants",
         "family": "gpt",
         "id": "gpt-4o",
-        "knowledge": "2024-05",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -149422,9 +149959,9 @@
         "attachment": false,
         "canonical_model_id": "amazon/ergo-1.0",
         "cost": {
-          "cache_read": 0.027,
-          "input": 0.9,
-          "output": 2.7
+          "cache_read": 0.03,
+          "input": 0.8,
+          "output": 2.5
         },
         "description": "Open-weights agentic reasoning model for software engineering and long-running professional work",
         "family": "ergo",
@@ -149547,7 +150084,7 @@
         "id": "Gryphe/MythoMax-L2-13b",
         "last_updated": "2023-08-10",
         "limit": {
-          "context": 8192,
+          "context": 4096,
           "output": 3200
         },
         "modalities": {
@@ -150515,9 +151052,9 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen3.6-35b-a3b",
         "cost": {
-          "cache_read": 0.035,
-          "input": 0.1,
-          "output": 0.89
+          "cache_read": 0.097,
+          "input": 0.107,
+          "output": 0.805
         },
         "description": "Open multimodal Qwen MoE for local agents that need vision, audio, and code",
         "family": "qwen",
@@ -150906,7 +151443,7 @@
         "attachment": true,
         "canonical_model_id": "xiaomi/mimo-v2.6-flash",
         "cost": {
-          "cache_read": 0.003,
+          "cache_read": 0.0028,
           "input": 0.14,
           "output": 0.28
         },
@@ -151293,9 +151830,9 @@
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-v4-pro",
         "cost": {
-          "cache_read": 0.22,
-          "input": 0.6153,
-          "output": 1.5075
+          "cache_read": 0.2,
+          "input": 0.89,
+          "output": 1.5069
         },
         "description": "Open MoE flagship with million-token context for coding and long agent runs",
         "family": "deepseek-pro",
@@ -151427,9 +151964,9 @@
         "attachment": true,
         "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017",
         "cost": {
-          "cache_read": 0.001,
-          "input": 0.02,
-          "output": 0.2
+          "cache_read": 0.0021,
+          "input": 0.051,
+          "output": 0.25
         },
         "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
         "family": "deepseek-flash",
@@ -153265,9 +153802,8 @@
         "attachment": false,
         "canonical_model_id": "zhipuai/glm-5.2",
         "cost": {
-          "cache_read": 0.105,
-          "input": 0.5625,
-          "output": 1.8
+          "input": 0.0069,
+          "output": 2.61
         },
         "description": "Open flagship GLM for long-horizon coding agents and million-token context work",
         "family": "glm",
@@ -155533,7 +156069,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "openai/gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -155568,7 +156104,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "openai/gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -155603,7 +156139,7 @@
         "description": "Omni-era GPT for multimodal chat, practical coding, and general assistants",
         "family": "gpt",
         "id": "openai/gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -155638,7 +156174,7 @@
         "description": "Small omni GPT for cheap multimodal assistance and production-scale traffic",
         "family": "gpt-mini",
         "id": "openai/gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -156722,7 +157258,7 @@
         "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
         "family": "o",
         "id": "openai/o3",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -164061,7 +164597,7 @@
         "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
         "family": "o",
         "id": "o3",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -169617,6 +170153,51 @@
         "temperature": true,
         "tool_call": true
       },
+      "qwen4-35b-a3b-uncensored": {
+        "attachment": true,
+        "canonical_model_id": "alibaba/qwen4-35b-a3b",
+        "cost": {
+          "cache_read": 0.0383,
+          "input": 0.1886,
+          "output": 0.9714
+        },
+        "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+        "family": "qwen",
+        "id": "qwen4-35b-a3b-uncensored",
+        "last_updated": "2026-12-04",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Qwen4 35B A3B Uncensored",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "medium",
+              "high",
+              "xhigh"
+            ]
+          }
+        ],
+        "release_date": "2026-12-04",
+        "temperature": true,
+        "tool_call": true
+      },
       "step-3-7-flash": {
         "attachment": true,
         "canonical_model_id": "stepfun/step-3.7-flash",
@@ -169659,52 +170240,6 @@
           }
         ],
         "release_date": "2026-05-29",
-        "temperature": true,
-        "tool_call": true
-      },
-      "step-5-preview": {
-        "attachment": true,
-        "canonical_model_id": "stepfun/step-5-preview",
-        "cost": {
-          "cache_read": 0.0571,
-          "input": 1.14,
-          "output": 2.86
-        },
-        "description": "StepFun's next-generation flagship base model for coding and professional knowledge work, with native text, image, and video input and a 1M-token context window",
-        "family": "step",
-        "id": "step-5-preview",
-        "last_updated": "2026-09-20",
-        "limit": {
-          "context": 262144,
-          "output": 65536
-        },
-        "modalities": {
-          "input": [
-            "image",
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Step 5 Preview",
-        "open_weights": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "none",
-              "minimal",
-              "low",
-              "medium",
-              "high",
-              "xhigh",
-              "max"
-            ]
-          }
-        ],
-        "release_date": "2026-09-16",
         "temperature": true,
         "tool_call": true
       },
@@ -170015,7 +170550,7 @@
         "attachment": false,
         "canonical_model_id": "amazon/ergo-1.0",
         "cost": {
-          "cache_read": 0.085,
+          "cache_read": 0.042857,
           "input": 0.85,
           "output": 2.65
         },
@@ -171730,8 +172265,8 @@
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-chat",
         "cost": {
-          "input": 0.2574,
-          "output": 1.0287
+          "input": 0.32,
+          "output": 0.89
         },
         "description": "DeepSeek chat model for instruction following, coding, and analysis",
         "family": "deepseek",
@@ -171739,8 +172274,8 @@
         "knowledge": "2025-09",
         "last_updated": "2026-02-28",
         "limit": {
-          "context": 128000,
-          "output": 16000
+          "context": 163840,
+          "output": 16384
         },
         "modalities": {
           "input": [
@@ -172129,9 +172664,9 @@
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-v4-flash-0731",
         "cost": {
-          "cache_read": 0.035,
-          "input": 0.0458,
-          "output": 0.27
+          "cache_read": 0.015,
+          "input": 0.06,
+          "output": 0.18
         },
         "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows.",
         "family": "deepseek-flash",
@@ -172140,7 +172675,7 @@
         "last_updated": "2026-07-31",
         "limit": {
           "context": 1048576,
-          "output": 943718
+          "output": 384000
         },
         "modalities": {
           "input": [
@@ -172217,9 +172752,9 @@
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-v4-pro",
         "cost": {
-          "cache_read": 0.22,
-          "input": 0.59502,
-          "output": 1.5216
+          "cache_read": 0.2,
+          "input": 0.89,
+          "output": 1.5069
         },
         "description": "Flagship DeepSeek model for coding, reasoning, and agentic work",
         "family": "deepseek-pro",
@@ -174230,9 +174765,9 @@
         "attachment": true,
         "canonical_model_id": "google/gemma-4-26b-a4b-it",
         "cost": {
-          "cache_read": 0.023,
-          "input": 0.047,
-          "output": 0.169
+          "cache_read": 0.022,
+          "input": 0.044,
+          "output": 0.158
         },
         "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
         "family": "gemma",
@@ -174273,9 +174808,9 @@
         "attachment": true,
         "canonical_model_id": "google/gemma-4-31b-it",
         "cost": {
-          "cache_read": 0.1,
-          "input": 0.1,
-          "output": 0.34
+          "cache_read": 0.012,
+          "input": 0.12,
+          "output": 0.37
         },
         "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
         "family": "gemma",
@@ -176313,40 +176848,6 @@
         "temperature": true,
         "tool_call": true
       },
-      "mistralai/devstral-2512": {
-        "attachment": true,
-        "canonical_model_id": "mistral/devstral-2512",
-        "cost": {
-          "cache_read": 0.04,
-          "input": 0.4,
-          "output": 2
-        },
-        "description": "Devstral 2 is a state-of-the-art open-source model by Mistral AI specializing in agentic coding. It is a 123B-parameter dense transformer model supporting a 256K context window. Devstral 2 supports exploring...",
-        "family": "devstral",
-        "id": "mistralai/devstral-2512",
-        "knowledge": "2025-12",
-        "last_updated": "2025-12-09",
-        "limit": {
-          "context": 262144,
-          "output": 209715
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Devstral 2",
-        "open_weights": true,
-        "reasoning": false,
-        "release_date": "2025-12-09",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
       "mistralai/ministral-14b": {
         "attachment": true,
         "canonical_model_id": "mistral/ministral-14b",
@@ -176546,74 +177047,6 @@
         "temperature": true,
         "tool_call": true
       },
-      "mistralai/mistral-large": {
-        "attachment": true,
-        "canonical_model_id": "mistral/mistral-large",
-        "cost": {
-          "cache_read": 0.2,
-          "input": 2,
-          "output": 6
-        },
-        "description": "Flagship Mistral model for advanced reasoning, coding, and multilingual work",
-        "family": "mistral-large",
-        "id": "mistralai/mistral-large",
-        "knowledge": "2024-11-30",
-        "last_updated": "2024-02-26",
-        "limit": {
-          "context": 128000,
-          "output": 102400
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Mistral Large",
-        "open_weights": false,
-        "reasoning": false,
-        "release_date": "2024-02-26",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "mistralai/mistral-large-2407": {
-        "attachment": true,
-        "canonical_model_id": "mistral/mistral-large-2407",
-        "cost": {
-          "cache_read": 0.2,
-          "input": 2,
-          "output": 6
-        },
-        "description": "Flagship Mistral model for advanced reasoning, coding, and multilingual work",
-        "family": "mistral-large",
-        "id": "mistralai/mistral-large-2407",
-        "knowledge": "2024-03-31",
-        "last_updated": "2024-07-24",
-        "limit": {
-          "context": 131072,
-          "output": 104857
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Mistral Large 2407",
-        "open_weights": true,
-        "reasoning": false,
-        "release_date": "2024-07-24",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
       "mistralai/mistral-large-2512": {
         "attachment": true,
         "canonical_model_id": "mistral/mistral-large-2512",
@@ -176763,40 +177196,6 @@
         "open_weights": true,
         "reasoning": false,
         "release_date": "2024-07-18",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "mistralai/mistral-saba": {
-        "attachment": true,
-        "canonical_model_id": "mistral/mistral-saba",
-        "cost": {
-          "cache_read": 0.02,
-          "input": 0.2,
-          "output": 0.6
-        },
-        "description": "Mistral model for multilingual chat, reasoning, and tool-assisted workflows",
-        "family": "mistral",
-        "id": "mistralai/mistral-saba",
-        "knowledge": "2024-09-30",
-        "last_updated": "2025-02-17",
-        "limit": {
-          "context": 32768,
-          "output": 26214
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Saba",
-        "open_weights": false,
-        "reasoning": false,
-        "release_date": "2025-02-17",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -176970,40 +177369,6 @@
         "open_weights": true,
         "reasoning": false,
         "release_date": "2025-06-20",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "mistralai/mixtral-8x22b-instruct": {
-        "attachment": true,
-        "canonical_model_id": "mistral/mixtral-8x22b-instruct",
-        "cost": {
-          "cache_read": 0.2,
-          "input": 2,
-          "output": 6
-        },
-        "description": "Mistral model for multilingual chat, reasoning, and tool-assisted workflows",
-        "family": "mixtral",
-        "id": "mistralai/mixtral-8x22b-instruct",
-        "knowledge": "2024-01-31",
-        "last_updated": "2024-04-17",
-        "limit": {
-          "context": 65536,
-          "output": 52428
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Mixtral 8x22B Instruct",
-        "open_weights": true,
-        "reasoning": false,
-        "release_date": "2024-04-17",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -178106,101 +178471,6 @@
         "temperature": true,
         "tool_call": true
       },
-      "openai/gpt-3.5-turbo-0613": {
-        "attachment": true,
-        "cost": {
-          "input": 1,
-          "output": 2
-        },
-        "description": "Compact GPT model for low-latency assistance and high-volume workloads",
-        "family": "gpt",
-        "id": "openai/gpt-3.5-turbo-0613",
-        "last_updated": "2024-01-25",
-        "limit": {
-          "context": 4095,
-          "output": 3685
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-        "open_weights": false,
-        "reasoning": false,
-        "release_date": "2024-01-25",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "openai/gpt-3.5-turbo-16k": {
-        "attachment": true,
-        "cost": {
-          "input": 3,
-          "output": 4
-        },
-        "description": "Compact GPT model for low-latency assistance and high-volume workloads",
-        "family": "gpt",
-        "id": "openai/gpt-3.5-turbo-16k",
-        "last_updated": "2023-08-28",
-        "limit": {
-          "context": 16385,
-          "output": 4096
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "OpenAI: GPT-3.5 Turbo 16k",
-        "open_weights": false,
-        "reasoning": false,
-        "release_date": "2023-08-28",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "openai/gpt-4": {
-        "attachment": true,
-        "canonical_model_id": "openai/gpt-4",
-        "cost": {
-          "input": 30,
-          "output": 60
-        },
-        "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
-        "family": "gpt",
-        "id": "openai/gpt-4",
-        "knowledge": "2023-11",
-        "last_updated": "2024-04-09",
-        "limit": {
-          "context": 8191,
-          "output": 4096
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "GPT-4",
-        "open_weights": false,
-        "reasoning": false,
-        "release_date": "2023-11-06",
-        "structured_output": false,
-        "temperature": true,
-        "tool_call": true
-      },
       "openai/gpt-4.1": {
         "attachment": true,
         "canonical_model_id": "openai/gpt-4.1",
@@ -178212,7 +178482,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "openai/gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -178248,7 +178518,7 @@
         "description": "GPT 4.1 is OpenAI's flagship model for complex tasks. It is well suited for problem solving across domains.",
         "family": "gpt",
         "id": "openai/gpt-4.1-fast",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -178283,7 +178553,7 @@
         "description": "Compact GPT model for low-latency assistance and high-volume workloads",
         "family": "gpt-mini",
         "id": "openai/gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -178319,7 +178589,7 @@
         "description": "GPT 4.1 mini provides a balance between intelligence, speed, and cost that makes it an attractive model for many use cases.",
         "family": "gpt-mini",
         "id": "openai/gpt-4.1-mini-fast",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -178354,7 +178624,7 @@
         "description": "Compact GPT model for low-latency assistance and high-volume workloads",
         "family": "gpt-nano",
         "id": "openai/gpt-4.1-nano",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -178389,7 +178659,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "openai/gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -178423,7 +178693,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "openai/gpt-4o-2024-05-13",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-05-13",
         "limit": {
           "context": 128000,
@@ -178458,7 +178728,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "openai/gpt-4o-2024-08-06",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -178493,7 +178763,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "openai/gpt-4o-2024-11-20",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-11-20",
         "limit": {
           "context": 128000,
@@ -178529,7 +178799,7 @@
         "description": "GPT-4o from OpenAI has broad general knowledge and domain expertise allowing it to follow complex instructions in natural language and solve difficult problems accurately. It matches GPT-4 Turbo performance with a faster and cheaper API.",
         "family": "gpt",
         "id": "openai/gpt-4o-fast",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -178564,7 +178834,7 @@
         "description": "Compact GPT model for low-latency assistance and high-volume workloads",
         "family": "gpt-mini",
         "id": "openai/gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -178599,7 +178869,7 @@
         "description": "Compact GPT model for low-latency assistance and high-volume workloads",
         "family": "gpt-mini",
         "id": "openai/gpt-4o-mini-2024-07-18",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -178635,7 +178905,7 @@
         "description": "GPT-4o mini from OpenAI is their most advanced and cost-efficient small model. It is multi-modal (accepting text or image inputs and outputting text) and has higher intelligence than gpt-3.5-turbo but is just as fast.",
         "family": "gpt-mini",
         "id": "openai/gpt-4o-mini-fast",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -181731,7 +182001,7 @@
         "last_updated": "2025-08-05",
         "limit": {
           "context": 131072,
-          "output": 65536
+          "output": 117964
         },
         "modalities": {
           "input": [
@@ -181853,7 +182123,7 @@
         "description": "o1 is OpenAI's flagship reasoning model, designed for complex problems that require deep thinking. It provides strong reasoning capabilities with improved accuracy for complex multi-step tasks.",
         "family": "o",
         "id": "openai/o1",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-12-05",
         "limit": {
           "context": 200000,
@@ -181898,7 +182168,7 @@
         "description": "O-series reasoning model for hard analysis, math, coding, and planning",
         "family": "o",
         "id": "openai/o3",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -181943,7 +182213,7 @@
         "description": "OpenAI's o3 is their most powerful reasoning model, setting new state-of-the-art benchmarks in coding, math, science, and visual perception. It excels at complex queries requiring multi-faceted analysis, with particular strength in analyzing images, charts, and graphics.",
         "family": "o",
         "id": "openai/o3-fast",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -181990,7 +182260,7 @@
         "description": "o3-mini is OpenAI's most recent small reasoning model, providing high intelligence at the same cost and latency targets of o1-mini.",
         "family": "o-mini",
         "id": "openai/o3-mini",
-        "knowledge": "2024-05",
+        "knowledge": "2023-10",
         "last_updated": "2025-01-29",
         "limit": {
           "context": 200000,
@@ -182033,7 +182303,7 @@
         "description": "O-series reasoning model for hard analysis, math, coding, and planning",
         "family": "o-pro",
         "id": "openai/o3-pro",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-06-10",
         "limit": {
           "context": 200000,
@@ -182078,7 +182348,7 @@
         "description": "OpenAI's o4-mini delivers fast, cost-efficient reasoning with exceptional performance for its size, particularly excelling in math (best-performing on AIME benchmarks), coding, and visual tasks.",
         "family": "o-mini",
         "id": "openai/o4-mini",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -183570,9 +183840,9 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen3.5-9b",
         "cost": {
-          "cache_read": 0.03825,
-          "input": 0.0425,
-          "output": 0.0625
+          "cache_read": 0.036,
+          "input": 0.04,
+          "output": 0.059
         },
         "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
         "family": "qwen",
@@ -184183,9 +184453,9 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen3.8-27b",
         "cost": {
-          "cache_read": 0.0175,
-          "input": 0.035,
-          "output": 1.5
+          "cache_read": 0.0039,
+          "input": 0.039,
+          "output": 1.25
         },
         "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
         "family": "qwen",
@@ -185348,6 +185618,47 @@
         ],
         "release_date": "2026-10-07",
         "structured_output": false,
+        "temperature": true,
+        "tool_call": true
+      },
+      "stealth/tinsel-alpha": {
+        "attachment": true,
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
+        "id": "stealth/tinsel-alpha",
+        "last_updated": "2026-12-04",
+        "limit": {
+          "context": 1048576,
+          "output": 943718
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Tinsel Alpha",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-04",
+        "structured_output": true,
         "temperature": true,
         "tool_call": true
       },
@@ -186928,7 +187239,7 @@
             "text"
           ]
         },
-        "name": "MiMo-V2.6-Flash-MOPD",
+        "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
         "open_weights": true,
         "reasoning": true,
         "reasoning_options": [
@@ -188290,9 +188601,9 @@
       "~deepseek/deepseek-v4-flash-latest": {
         "attachment": false,
         "cost": {
-          "cache_read": 0.035,
-          "input": 0.0458,
-          "output": 0.27
+          "cache_read": 0.015,
+          "input": 0.06,
+          "output": 0.18
         },
         "description": "This model always redirects to the latest model in the DeepSeek V4 Flash family.",
         "family": "deepseek",
@@ -194984,6 +195295,39 @@
         "temperature": true,
         "tool_call": true
       },
+      "deepseek-v4.1-flash-abliterated": {
+        "attachment": true,
+        "cost": {
+          "cache_read": 0.03,
+          "input": 0.3,
+          "output": 1.2
+        },
+        "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
+        "family": "deepseek",
+        "id": "deepseek-v4.1-flash-abliterated",
+        "last_updated": "2026-12-05",
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "DeepSeek V4.1 Flash Abliterated",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [],
+        "release_date": "2026-12-05",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "deepseek-v4.1-flash-cyber": {
         "attachment": true,
         "cost": {
@@ -195195,6 +195539,38 @@
         ],
         "release_date": "2026-12-01",
         "temperature": false,
+        "tool_call": true
+      },
+      "ergo-1.0-abliterated": {
+        "attachment": false,
+        "cost": {
+          "cache_read": 0.06,
+          "input": 2,
+          "output": 6
+        },
+        "description": "Reasoning model for deliberate analysis, multi-step problem solving, and tool use",
+        "family": "ergo",
+        "id": "ergo-1.0-abliterated",
+        "last_updated": "2026-12-05",
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Amazon Ergo Abliterated",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [],
+        "release_date": "2026-12-05",
+        "structured_output": true,
+        "temperature": true,
         "tool_call": true
       },
       "fugu-max": {
@@ -196996,7 +197372,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1000000,
@@ -197031,7 +197407,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1000000,
@@ -197066,7 +197442,7 @@
         "description": "Tiny GPT-4.1 option for classification, routing, and very high-volume tasks",
         "family": "gpt-nano",
         "id": "gpt-4.1-nano",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1000000,
@@ -197099,7 +197475,7 @@
         "description": "Omni-era GPT for multimodal chat, practical coding, and general assistants",
         "family": "gpt",
         "id": "gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -197134,7 +197510,7 @@
         "description": "Small omni GPT for cheap multimodal assistance and production-scale traffic",
         "family": "gpt-mini",
         "id": "gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -199863,6 +200239,38 @@
         "temperature": false,
         "tool_call": true
       },
+      "kimi-k3.1-pro-abliterated": {
+        "attachment": false,
+        "cost": {
+          "cache_read": 0.58,
+          "input": 5,
+          "output": 28
+        },
+        "description": "Kimi model for long-context chat, coding, and agentic reasoning",
+        "family": "kimi-pro",
+        "id": "kimi-k3.1-pro-abliterated",
+        "last_updated": "2026-12-05",
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Kimi K3.1 Pro Abliterated",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [],
+        "release_date": "2026-12-05",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "kimi-k3.1-pro-highspeed": {
         "attachment": true,
         "cost": {
@@ -199954,6 +200362,52 @@
         "release_date": "2026-11-20",
         "structured_output": true,
         "temperature": false,
+        "tool_call": true
+      },
+      "kolibri-1": {
+        "attachment": false,
+        "canonical_model_id": "aleph-alpha/kolibri-1",
+        "cost": {
+          "cache_read": 0.021,
+          "input": 0.08,
+          "output": 0.33
+        },
+        "description": "Aleph Alpha's German and English mixture-of-experts reasoning model (78B total, 3.46B active) for chat, RAG and agents",
+        "family": "kolibri",
+        "id": "kolibri-1",
+        "knowledge": "2026-06-18",
+        "last_updated": "2026-10-03",
+        "limit": {
+          "context": 262144,
+          "output": 262144
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Kolibri 1",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "minimal",
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-10-03",
+        "temperature": true,
         "tool_call": true
       },
       "ling-3.0-flash": {
@@ -201394,7 +201848,7 @@
         "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
         "family": "o",
         "id": "o3",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -202619,6 +203073,53 @@
           }
         ],
         "release_date": "2026-02-15",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "qwen4-35b-a3b": {
+        "attachment": true,
+        "canonical_model_id": "alibaba/qwen4-35b-a3b",
+        "cost": {
+          "input": 0.06,
+          "output": 0.36
+        },
+        "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+        "family": "qwen",
+        "id": "qwen4-35b-a3b",
+        "last_updated": "2026-12-04",
+        "limit": {
+          "context": 991808,
+          "output": 262144
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Qwen4 35B A3B",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "minimal",
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-04",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -204730,6 +205231,53 @@
         "temperature": true,
         "tool_call": true
       },
+      "alibaba/qwen4-35b-a3b": {
+        "attachment": true,
+        "canonical_model_id": "alibaba/qwen4-35b-a3b",
+        "cost": {
+          "input": 0.06,
+          "output": 0.36
+        },
+        "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+        "family": "qwen",
+        "id": "alibaba/qwen4-35b-a3b",
+        "last_updated": "2026-12-04",
+        "limit": {
+          "context": 991808,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Qwen4 35B A3B (Alibaba Cloud)",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "minimal",
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-04",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "alibaba/qwen4-max": {
         "attachment": true,
         "canonical_model_id": "alibaba/qwen4-max",
@@ -205511,6 +206059,48 @@
         "release_date": "2026-09-28",
         "structured_output": true,
         "temperature": false,
+        "tool_call": true
+      },
+      "atlascloud/grok-4-5": {
+        "attachment": true,
+        "cost": {
+          "cache_read": 0.3,
+          "input": 2,
+          "output": 6
+        },
+        "description": "Grok model for agentic tool use, reasoning, coding, and live assistance",
+        "family": "grok",
+        "id": "atlascloud/grok-4-5",
+        "last_updated": "2026-07-08",
+        "limit": {
+          "context": 500000,
+          "output": 500000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Grok 4.5 (AtlasCloud)",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high"
+            ]
+          }
+        ],
+        "release_date": "2026-07-08",
+        "structured_output": true,
+        "temperature": true,
         "tool_call": true
       },
       "aws-bedrock/claude-fable-5": {
@@ -207758,7 +208348,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "azure/gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1000000,
@@ -207793,7 +208383,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "azure/gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1000000,
@@ -207828,7 +208418,7 @@
         "description": "Tiny GPT-4.1 option for classification, routing, and very high-volume tasks",
         "family": "gpt-nano",
         "id": "azure/gpt-4.1-nano",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1000000,
@@ -207862,7 +208452,7 @@
         "description": "Omni-era GPT for multimodal chat, practical coding, and general assistants",
         "family": "gpt",
         "id": "azure/gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -207897,7 +208487,7 @@
         "description": "Small omni GPT for cheap multimodal assistance and production-scale traffic",
         "family": "gpt-mini",
         "id": "azure/gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -215051,6 +215641,147 @@
         "temperature": true,
         "tool_call": true
       },
+      "hetzner/glm-5.3": {
+        "attachment": false,
+        "canonical_model_id": "zhipuai/glm-5.3",
+        "cost": {
+          "cache_read": 0.186,
+          "input": 0.74,
+          "output": 2.97
+        },
+        "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
+        "family": "glm",
+        "id": "hetzner/glm-5.3",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-08-14",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GLM-5.3 (Hetzner)",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-08-14",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "hetzner/glm-5.3-flash": {
+        "attachment": true,
+        "canonical_model_id": "zhipuai/glm-5.3-flash",
+        "cost": {
+          "cache_read": 0.03,
+          "input": 0.12,
+          "output": 0.47
+        },
+        "description": "Native multimodal GLM model for efficient coding and long-horizon agent tasks",
+        "family": "glm-flash",
+        "id": "hetzner/glm-5.3-flash",
+        "last_updated": "2026-08-26",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GLM-5.3 Flash (Hetzner)",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-08-26",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "hetzner/kolibri-1": {
+        "attachment": false,
+        "canonical_model_id": "aleph-alpha/kolibri-1",
+        "cost": {
+          "cache_read": 0.021,
+          "input": 0.08,
+          "output": 0.33
+        },
+        "description": "Aleph Alpha's German and English mixture-of-experts reasoning model (78B total, 3.46B active) for chat, RAG and agents",
+        "family": "kolibri",
+        "id": "hetzner/kolibri-1",
+        "knowledge": "2026-06-18",
+        "last_updated": "2026-10-03",
+        "limit": {
+          "context": 262144,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Kolibri 1 (Hetzner)",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "minimal",
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-10-03",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "inference.net/deepseek-v4-flash": {
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-v4-flash",
@@ -217182,7 +217913,7 @@
           }
         ],
         "release_date": "2026-07-31",
-        "structured_output": false,
+        "structured_output": true,
         "temperature": true,
         "tool_call": true
       },
@@ -217229,7 +217960,7 @@
           }
         ],
         "release_date": "2026-09-10",
-        "structured_output": false,
+        "structured_output": true,
         "temperature": true,
         "tool_call": true
       },
@@ -217276,7 +218007,40 @@
           }
         ],
         "release_date": "2026-10-17",
-        "structured_output": false,
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "morph/deepseek-v4.1-flash-abliterated": {
+        "attachment": true,
+        "cost": {
+          "cache_read": 0.03,
+          "input": 0.3,
+          "output": 1.2
+        },
+        "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
+        "family": "deepseek",
+        "id": "morph/deepseek-v4.1-flash-abliterated",
+        "last_updated": "2026-12-05",
+        "limit": {
+          "context": 1048576,
+          "output": 393216
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "DeepSeek V4.1 Flash Abliterated (morph)",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [],
+        "release_date": "2026-12-05",
+        "structured_output": true,
         "temperature": true,
         "tool_call": true
       },
@@ -217322,7 +218086,7 @@
           }
         ],
         "release_date": "2026-10-17",
-        "structured_output": false,
+        "structured_output": true,
         "temperature": true,
         "tool_call": true
       },
@@ -217369,8 +218133,40 @@
           }
         ],
         "release_date": "2026-12-01",
-        "structured_output": false,
+        "structured_output": true,
         "temperature": false,
+        "tool_call": true
+      },
+      "morph/ergo-1.0-abliterated": {
+        "attachment": false,
+        "cost": {
+          "cache_read": 0.06,
+          "input": 2,
+          "output": 6
+        },
+        "description": "Reasoning model for deliberate analysis, multi-step problem solving, and tool use",
+        "family": "ergo",
+        "id": "morph/ergo-1.0-abliterated",
+        "last_updated": "2026-12-05",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Amazon Ergo Abliterated (morph)",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [],
+        "release_date": "2026-12-05",
+        "structured_output": true,
+        "temperature": true,
         "tool_call": true
       },
       "morph/glm-5.2": {
@@ -217418,7 +218214,7 @@
           }
         ],
         "release_date": "2026-06-13",
-        "structured_output": false,
+        "structured_output": true,
         "temperature": true,
         "tool_call": true
       },
@@ -217467,7 +218263,7 @@
           }
         ],
         "release_date": "2026-08-14",
-        "structured_output": false,
+        "structured_output": true,
         "temperature": true,
         "tool_call": true
       },
@@ -217516,7 +218312,7 @@
           }
         ],
         "release_date": "2026-08-26",
-        "structured_output": false,
+        "structured_output": true,
         "temperature": true,
         "tool_call": true
       },
@@ -217567,7 +218363,7 @@
           }
         ],
         "release_date": "2026-07-16",
-        "structured_output": false,
+        "structured_output": true,
         "temperature": false,
         "tool_call": true
       },
@@ -217617,7 +218413,7 @@
           }
         ],
         "release_date": "2026-07-16",
-        "structured_output": false,
+        "structured_output": true,
         "temperature": false,
         "tool_call": true
       },
@@ -217665,8 +218461,40 @@
           }
         ],
         "release_date": "2026-10-23",
-        "structured_output": false,
+        "structured_output": true,
         "temperature": false,
+        "tool_call": true
+      },
+      "morph/kimi-k3.1-pro-abliterated": {
+        "attachment": false,
+        "cost": {
+          "cache_read": 0.58,
+          "input": 5,
+          "output": 28
+        },
+        "description": "Kimi model for long-context chat, coding, and agentic reasoning",
+        "family": "kimi-pro",
+        "id": "morph/kimi-k3.1-pro-abliterated",
+        "last_updated": "2026-12-05",
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Kimi K3.1 Pro Abliterated (morph)",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [],
+        "release_date": "2026-12-05",
+        "structured_output": true,
+        "temperature": true,
         "tool_call": true
       },
       "novita/deepseek-v4-flash-0731": {
@@ -218703,7 +219531,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "openai/gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1000000,
@@ -218738,7 +219566,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "openai/gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1000000,
@@ -218773,7 +219601,7 @@
         "description": "Omni-era GPT for multimodal chat, practical coding, and general assistants",
         "family": "gpt",
         "id": "openai/gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -218808,7 +219636,7 @@
         "description": "Small omni GPT for cheap multimodal assistance and production-scale traffic",
         "family": "gpt-mini",
         "id": "openai/gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -220143,7 +220971,7 @@
         "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
         "family": "o",
         "id": "openai/o3",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -220467,8 +221295,8 @@
         "canonical_model_id": "zhipuai/glm-5.3",
         "cost": {
           "cache_read": 0.135,
-          "input": 0.45,
-          "output": 1.8
+          "input": 0.5,
+          "output": 2
         },
         "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
         "family": "glm",
@@ -228550,7 +229378,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "auto/openai/gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -228585,7 +229413,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "auto/openai/gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -228620,7 +229448,7 @@
         "description": "Omni-era GPT for multimodal chat, practical coding, and general assistants",
         "family": "gpt",
         "id": "auto/openai/gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -228655,7 +229483,7 @@
         "description": "Small omni GPT for cheap multimodal assistance and production-scale traffic",
         "family": "gpt-mini",
         "id": "auto/openai/gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -229731,7 +230559,7 @@
         "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
         "family": "o",
         "id": "auto/openai/o3",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -235557,7 +236385,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "openai/gpt-4",
-        "knowledge": "2023-11",
+        "knowledge": "2023-12",
         "last_updated": "2024-04-09",
         "limit": {
           "context": 8192,
@@ -235624,7 +236452,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "openai/gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -235659,7 +236487,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "openai/gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -235694,7 +236522,7 @@
         "description": "Tiny GPT-4.1 option for classification, routing, and very high-volume tasks",
         "family": "gpt-nano",
         "id": "openai/gpt-4.1-nano",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -235729,7 +236557,7 @@
         "description": "Omni-era GPT for multimodal chat, practical coding, and general assistants",
         "family": "gpt",
         "id": "openai/gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -235763,7 +236591,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "openai/gpt-4o-2024-05-13",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-05-13",
         "limit": {
           "context": 128000,
@@ -235798,7 +236626,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "openai/gpt-4o-2024-08-06",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -235833,7 +236661,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "openai/gpt-4o-2024-11-20",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-11-20",
         "limit": {
           "context": 128000,
@@ -235868,7 +236696,7 @@
         "description": "Small omni GPT for cheap multimodal assistance and production-scale traffic",
         "family": "gpt-mini",
         "id": "openai/gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -237464,7 +238292,7 @@
         "description": "O-series reasoning model for hard analysis, math, coding, and planning",
         "family": "o",
         "id": "openai/o1",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-12-05",
         "limit": {
           "context": 200000,
@@ -237509,7 +238337,7 @@
         "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
         "family": "o",
         "id": "openai/o3",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -237554,7 +238382,7 @@
         "description": "Smaller o-series reasoner for economical coding, math, and planning tasks",
         "family": "o-mini",
         "id": "openai/o3-mini",
-        "knowledge": "2024-05",
+        "knowledge": "2023-10",
         "last_updated": "2025-01-29",
         "limit": {
           "context": 200000,
@@ -237597,7 +238425,7 @@
         "description": "Fast o-series model for compact reasoning, coding, and tool use",
         "family": "o-mini",
         "id": "openai/o4-mini",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -244331,7 +245159,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -244361,7 +245189,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -252918,6 +253746,50 @@
         "structured_output": false,
         "tool_call": false
       },
+      "astorias/kimi-k3.1-pro-uncensored": {
+        "attachment": true,
+        "cost": {
+          "cache_read": 0.6,
+          "input": 2.6,
+          "output": 12.5
+        },
+        "description": "Astorias' uncensored version of Moonshot AI's Kimi K3.1 Pro, tuned to remove unnecessary refusals. It always reasons, with low to max effort, and supports tool calling, structured output and image input. Its behavior and response quality may differ from Kimi K3.1 Pro.",
+        "family": "kimi-pro",
+        "id": "astorias/kimi-k3.1-pro-uncensored",
+        "last_updated": "2026-12-05",
+        "limit": {
+          "context": 1048576,
+          "input": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Kimi K3.1 Pro Uncensored (Astorias)",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-05",
+        "structured_output": true,
+        "tool_call": true
+      },
       "auto-model": {
         "attachment": false,
         "cost": {
@@ -257999,85 +258871,6 @@
         "temperature": true,
         "tool_call": true
       },
-      "inclusionai/ling-3.0-tiny": {
-        "attachment": false,
-        "canonical_model_id": "inclusionai/ling-3.0-tiny",
-        "cost": {
-          "cache_read": 0.003,
-          "input": 0.015,
-          "output": 0.045
-        },
-        "description": "Lightweight hybrid-linear MoE reasoning model with 7.9B total and 1.3B active parameters for on-device deployment and offline agents",
-        "family": "ling-tiny",
-        "id": "inclusionai/ling-3.0-tiny",
-        "last_updated": "2026-08-07",
-        "limit": {
-          "context": 262144,
-          "input": 262144,
-          "output": 32768
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Ling 3.0 Tiny",
-        "open_weights": true,
-        "reasoning": false,
-        "release_date": "2026-08-07",
-        "structured_output": false,
-        "temperature": true,
-        "tool_call": true
-      },
-      "inclusionai/ling-3.0-tiny:thinking": {
-        "attachment": false,
-        "canonical_model_id": "inclusionai/ling-3.0-tiny",
-        "cost": {
-          "cache_read": 0.003,
-          "input": 0.015,
-          "output": 0.045
-        },
-        "description": "Lightweight hybrid-linear MoE reasoning model with 7.9B total and 1.3B active parameters for on-device deployment and offline agents",
-        "family": "ling-tiny",
-        "id": "inclusionai/ling-3.0-tiny:thinking",
-        "last_updated": "2026-08-07",
-        "limit": {
-          "context": 262144,
-          "input": 262144,
-          "output": 32768
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Ling 3.0 Tiny Thinking",
-        "open_weights": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "none",
-              "minimal",
-              "low",
-              "medium",
-              "high",
-              "xhigh"
-            ]
-          }
-        ],
-        "release_date": "2026-08-07",
-        "structured_output": false,
-        "temperature": true,
-        "tool_call": true
-      },
       "inclusionai/ling-3.1-flash": {
         "attachment": false,
         "canonical_model_id": "inclusionai/ling-3.1-flash",
@@ -261926,7 +262719,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "openai/gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -261962,7 +262755,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "openai/gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -261998,7 +262791,7 @@
         "description": "Omni-era GPT for multimodal chat, practical coding, and general assistants",
         "family": "gpt",
         "id": "openai/gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -262033,7 +262826,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "openai/gpt-4o-2024-08-06",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -262068,7 +262861,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "openai/gpt-4o-2024-11-20",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-11-20",
         "limit": {
           "context": 128000,
@@ -262103,7 +262896,7 @@
         "description": "Small omni GPT for cheap multimodal assistance and production-scale traffic",
         "family": "gpt-mini",
         "id": "openai/gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -264282,7 +265075,7 @@
         "description": "O-series reasoning model for hard analysis, math, coding, and planning",
         "family": "o",
         "id": "openai/o1",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-12-05",
         "limit": {
           "context": 200000,
@@ -264326,7 +265119,7 @@
         "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
         "family": "o",
         "id": "openai/o3",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -267240,9 +268033,9 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen3.8-27b",
         "cost": {
-          "cache_read": 0.04,
-          "input": 0.15,
-          "output": 0.7
+          "cache_read": 0.00234,
+          "input": 0.0234,
+          "output": 0.75
         },
         "description": "Dense 27B vision-language model for coding, agent tasks, and image and video understanding",
         "family": "qwen",
@@ -267703,9 +268496,9 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen3.8-27b",
         "cost": {
-          "cache_read": 0.04,
-          "input": 0.15,
-          "output": 0.7
+          "cache_read": 0.00234,
+          "input": 0.0234,
+          "output": 0.75
         },
         "description": "Dense 27B vision-language model for coding, agent tasks, and image and video understanding",
         "family": "qwen",
@@ -268009,9 +268802,9 @@
         "attachment": false,
         "canonical_model_id": "alibaba/qwen4-35b-a3b",
         "cost": {
-          "cache_read": 0.003,
-          "input": 0.045,
-          "output": 0.3
+          "cache_read": 0.01,
+          "input": 0.0225,
+          "output": 0.15
         },
         "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
         "family": "qwen",
@@ -268049,12 +268842,54 @@
         "temperature": true,
         "tool_call": true
       },
-      "qwen/qwen4-35b-a3b-uncensored": {
+      "qwen/qwen4-35b-a3b-abliterated": {
         "attachment": false,
         "cost": {
           "cache_read": 0.02,
           "input": 0.2,
           "output": 1.2
+        },
+        "description": "An abliterated (refusal-removed) edit of Qwen's open-weight Qwen4 35B A3B mixture-of-experts model (35B total, 3B active parameters) by slugger2333, served in FP8. It handles chat, coding and tool calling on text input. Reasoning is off by default; set a reasoning effort to turn it on. It has a 524,288-token context window shared by input and output. Zero data retention is available when your request requires it.",
+        "family": "qwen",
+        "id": "qwen/qwen4-35b-a3b-abliterated",
+        "last_updated": "2026-12-05",
+        "limit": {
+          "context": 524288,
+          "input": 524288,
+          "output": 32768
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Qwen4 35B A3B Abliterated",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "medium",
+              "high"
+            ]
+          }
+        ],
+        "release_date": "2026-12-05",
+        "structured_output": false,
+        "tool_call": true
+      },
+      "qwen/qwen4-35b-a3b-uncensored": {
+        "attachment": false,
+        "cost": {
+          "cache_read": 0.01,
+          "input": 0.1,
+          "output": 0.6
         },
         "description": "An uncensored edit of Qwen's open-weight Qwen4 35B A3B mixture-of-experts model (35B total, 3B active parameters), served in NVFP4. It handles chat, coding and tool calling on text input. Reasoning is off by default; set a reasoning effort to turn it on. It has a 262,144-token context window. This model is not available with zero data retention.",
         "family": "qwen",
@@ -272864,50 +273699,6 @@
         "temperature": false,
         "tool_call": true
       },
-      "anthropic/claude-sonnet-4-5": {
-        "attachment": true,
-        "canonical_model_id": "anthropic/claude-sonnet-4-5",
-        "cost": {
-          "cache_read": 0.3,
-          "cache_write": 3.75,
-          "input": 3,
-          "output": 15
-        },
-        "description": "Balanced Claude model for coding, analysis, agent workflows, and cost control",
-        "family": "claude-sonnet",
-        "id": "anthropic/claude-sonnet-4-5",
-        "knowledge": "2025-01-31",
-        "last_updated": "2025-09-29",
-        "limit": {
-          "context": 200000,
-          "output": 64000
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Claude Sonnet 4.5 (latest)",
-        "open_weights": false,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "toggle"
-          },
-          {
-            "min": 1024,
-            "type": "budget_tokens"
-          }
-        ],
-        "release_date": "2025-09-29",
-        "temperature": true,
-        "tool_call": true
-      },
       "anthropic/claude-sonnet-4-6": {
         "attachment": true,
         "canonical_model_id": "anthropic/claude-sonnet-4-6",
@@ -273242,45 +274033,6 @@
         "temperature": true,
         "tool_call": true
       },
-      "google/gemini-2.5-flash": {
-        "attachment": true,
-        "canonical_model_id": "google/gemini-2.5-flash",
-        "cost": {
-          "cache_read": 0.03,
-          "input": 0.3,
-          "input_audio": 1,
-          "output": 2.5
-        },
-        "description": "Fast Gemini workhorse for multimodal apps where latency and price matter",
-        "family": "gemini-flash",
-        "id": "google/gemini-2.5-flash",
-        "knowledge": "2025-01",
-        "last_updated": "2025-06-17",
-        "limit": {
-          "context": 1048576,
-          "output": 65536
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "audio",
-            "video",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Gemini 2.5 Flash",
-        "open_weights": false,
-        "reasoning": true,
-        "reasoning_options": [],
-        "release_date": "2025-06-17",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
       "google/gemini-2.5-flash-lite": {
         "attachment": true,
         "canonical_model_id": "google/gemini-2.5-flash-lite",
@@ -273320,60 +274072,6 @@
         "temperature": true,
         "tool_call": true
       },
-      "google/gemini-2.5-pro": {
-        "attachment": true,
-        "canonical_model_id": "google/gemini-2.5-pro",
-        "cost": {
-          "cache_read": 0.125,
-          "context_over_200k": {
-            "cache_read": 0.25,
-            "input": 2.5,
-            "output": 15
-          },
-          "input": 1.25,
-          "output": 10,
-          "tiers": [
-            {
-              "cache_read": 0.25,
-              "input": 2.5,
-              "output": 15,
-              "tier": {
-                "size": 200000,
-                "type": "context"
-              }
-            }
-          ]
-        },
-        "description": "Google's proven reasoning model for coding, math, and multimodal analysis",
-        "family": "gemini-pro",
-        "id": "google/gemini-2.5-pro",
-        "knowledge": "2025-01",
-        "last_updated": "2025-06-17",
-        "limit": {
-          "context": 1048576,
-          "output": 65536
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "audio",
-            "video",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Gemini 2.5 Pro",
-        "open_weights": false,
-        "reasoning": true,
-        "reasoning_options": [],
-        "release_date": "2025-06-17",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
       "google/gemini-3.1-flash-lite": {
         "attachment": true,
         "canonical_model_id": "google/gemini-3.1-flash-lite",
@@ -273409,45 +274107,6 @@
         "reasoning": true,
         "reasoning_options": [],
         "release_date": "2026-05-07",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "google/gemini-3.5-flash": {
-        "attachment": true,
-        "canonical_model_id": "google/gemini-3.5-flash",
-        "cost": {
-          "cache_read": 0.15,
-          "input": 1.5,
-          "input_audio": 1.5,
-          "output": 9
-        },
-        "description": "Fast Gemini model balancing multimodal reasoning, tool use, and cost",
-        "family": "gemini-flash",
-        "id": "google/gemini-3.5-flash",
-        "knowledge": "2025-01",
-        "last_updated": "2026-05-19",
-        "limit": {
-          "context": 1048576,
-          "output": 65536
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video",
-            "audio",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Gemini 3.5 Flash",
-        "open_weights": false,
-        "reasoning": true,
-        "reasoning_options": [],
-        "release_date": "2026-05-19",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -273517,6 +274176,76 @@
         "reasoning": true,
         "reasoning_options": [],
         "release_date": "2026-11-10",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "google/gemini-4-hydrogen": {
+        "attachment": true,
+        "canonical_model_id": "google/gemini-4-hydrogen",
+        "cost": {
+          "cache_read": 0.075,
+          "input": 1.5,
+          "output": 7.5
+        },
+        "description": "Google's Gemini 4 model for everyday coding and agentic workflows, with four thinking levels and a 1M-token context window",
+        "family": "gemini",
+        "id": "google/gemini-4-hydrogen",
+        "knowledge": "2026-03",
+        "last_updated": "2026-11-12",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Gemini 4 Hydrogen",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [],
+        "release_date": "2026-11-12",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "google/gemini-4-neon": {
+        "attachment": true,
+        "canonical_model_id": "google/gemini-4-neon",
+        "cost": {
+          "cache_read": 0.15,
+          "input": 3,
+          "output": 15
+        },
+        "description": "Google's Gemini 4 model for fast, frontier-level coding, knowledge work and science workflows, with four thinking levels and a 1M-token context window",
+        "family": "gemini",
+        "id": "google/gemini-4-neon",
+        "knowledge": "2026-03",
+        "last_updated": "2026-11-18",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Gemini 4 Neon",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [],
+        "release_date": "2026-11-18",
         "structured_output": true,
         "temperature": false,
         "tool_call": true
@@ -273666,7 +274395,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "openai/gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -273701,7 +274430,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "openai/gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -274183,8 +274912,24 @@
         "canonical_model_id": "openai/gpt-5.6-luna",
         "cost": {
           "cache_read": 0.02,
+          "context_over_200k": {
+            "cache_read": 0.04,
+            "input": 0.4,
+            "output": 1.8
+          },
           "input": 0.2,
-          "output": 1.2
+          "output": 1.2,
+          "tiers": [
+            {
+              "cache_read": 0.04,
+              "input": 0.4,
+              "output": 1.8,
+              "tier": {
+                "size": 272000,
+                "type": "context"
+              }
+            }
+          ]
         },
         "description": "Cost-efficient GPT-5.6 model for fast, high-volume workloads",
         "family": "gpt-luna",
@@ -274231,8 +274976,24 @@
         "canonical_model_id": "openai/gpt-5.6-sol",
         "cost": {
           "cache_read": 0.5,
+          "context_over_200k": {
+            "cache_read": 1,
+            "input": 10,
+            "output": 45
+          },
           "input": 5,
-          "output": 30
+          "output": 30,
+          "tiers": [
+            {
+              "cache_read": 1,
+              "input": 10,
+              "output": 45,
+              "tier": {
+                "size": 272000,
+                "type": "context"
+              }
+            }
+          ]
         },
         "description": "Frontier GPT-5.6 model for complex professional work, coding, and agentic workflows",
         "family": "gpt-sol",
@@ -274254,6 +275015,70 @@
           ]
         },
         "name": "GPT-5.6 Sol",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-07-09",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "openai/gpt-5.6-terra": {
+        "attachment": true,
+        "canonical_model_id": "openai/gpt-5.6-terra",
+        "cost": {
+          "cache_read": 0.2,
+          "context_over_200k": {
+            "cache_read": 0.4,
+            "input": 4,
+            "output": 18
+          },
+          "input": 2,
+          "output": 12,
+          "tiers": [
+            {
+              "cache_read": 0.4,
+              "input": 4,
+              "output": 18,
+              "tier": {
+                "size": 272000,
+                "type": "context"
+              }
+            }
+          ]
+        },
+        "description": "Balanced GPT-5.6 model for capable, cost-efficient everyday work",
+        "family": "gpt-terra",
+        "id": "openai/gpt-5.6-terra",
+        "knowledge": "2026-02-16",
+        "last_updated": "2026-07-09",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GPT-5.6 Terra",
         "open_weights": false,
         "reasoning": true,
         "reasoning_options": [
@@ -274569,7 +275394,7 @@
         "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
         "family": "o",
         "id": "openai/o3",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -274586,93 +275411,6 @@
           ]
         },
         "name": "o3",
-        "open_weights": false,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "low",
-              "medium",
-              "high"
-            ]
-          }
-        ],
-        "release_date": "2025-04-16",
-        "structured_output": true,
-        "temperature": false,
-        "tool_call": true
-      },
-      "openai/o3-mini": {
-        "attachment": false,
-        "canonical_model_id": "openai/o3-mini",
-        "cost": {
-          "cache_read": 0.55,
-          "input": 1.1,
-          "output": 4.4
-        },
-        "description": "Smaller o-series reasoner for economical coding, math, and planning tasks",
-        "family": "o-mini",
-        "id": "openai/o3-mini",
-        "knowledge": "2024-05",
-        "last_updated": "2025-01-29",
-        "limit": {
-          "context": 200000,
-          "output": 100000
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "o3-mini",
-        "open_weights": false,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "low",
-              "medium",
-              "high"
-            ]
-          }
-        ],
-        "release_date": "2024-12-20",
-        "structured_output": true,
-        "temperature": false,
-        "tool_call": true
-      },
-      "openai/o4-mini": {
-        "attachment": true,
-        "canonical_model_id": "openai/o4-mini",
-        "cost": {
-          "cache_read": 0.275,
-          "input": 1.1,
-          "output": 4.4
-        },
-        "description": "Fast o-series model for compact reasoning, coding, and tool use",
-        "family": "o-mini",
-        "id": "openai/o4-mini",
-        "knowledge": "2024-05",
-        "last_updated": "2025-04-16",
-        "limit": {
-          "context": 200000,
-          "output": 100000
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "o4-mini",
         "open_weights": false,
         "reasoning": true,
         "reasoning_options": [
@@ -274770,8 +275508,24 @@
         "canonical_model_id": "xai/grok-4.7",
         "cost": {
           "cache_read": 0.5,
+          "context_over_200k": {
+            "cache_read": 1,
+            "input": 4,
+            "output": 12
+          },
           "input": 2,
-          "output": 6
+          "output": 6,
+          "tiers": [
+            {
+              "cache_read": 1,
+              "input": 4,
+              "output": 12,
+              "tier": {
+                "size": 200000,
+                "type": "context"
+              }
+            }
+          ]
         },
         "description": "xAI's frontier model for long-running agents, coding, knowledge work, and visual projects",
         "family": "grok",
@@ -285463,9 +286217,9 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen3.8-27b",
         "cost": {
-          "cache_read": 0.0468,
-          "input": 0.1755,
-          "output": 0.819
+          "cache_read": 0.002738,
+          "input": 0.027378,
+          "output": 0.8775
         },
         "description": "Dense 27B vision-language model for coding, agent tasks, and image and video understanding",
         "family": "qwen",
@@ -286027,7 +286781,8 @@
               "none",
               "low",
               "medium",
-              "high"
+              "high",
+              "xhigh"
             ]
           }
         ],
@@ -288417,7 +289172,7 @@
         "description": "Omni-era GPT for multimodal chat, practical coding, and general assistants",
         "family": "gpt",
         "id": "openai/gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -292464,7 +293219,7 @@
         },
         "family": "gpt",
         "id": "gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -292515,7 +293270,7 @@
         },
         "family": "gpt-mini",
         "id": "gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -292566,7 +293321,7 @@
         },
         "family": "gpt",
         "id": "gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -292601,7 +293356,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "gpt-4o-2024-08-06",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -292635,7 +293390,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "gpt-4o-2024-11-20",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-11-20",
         "limit": {
           "context": 128000,
@@ -292685,7 +293440,7 @@
         },
         "family": "gpt-mini",
         "id": "gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -295341,7 +296096,7 @@
         },
         "family": "o",
         "id": "o3",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -295385,7 +296140,7 @@
         "description": "High-effort o3 tier for difficult technical reasoning and careful answers",
         "family": "o-pro",
         "id": "o3-pro",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-06-10",
         "limit": {
           "context": 200000,
@@ -305293,6 +306048,55 @@
         "structured_output": true,
         "temperature": true,
         "tool_call": true
+      },
+      "subq-savant-1.4-free": {
+        "attachment": true,
+        "canonical_model_id": "subquadratic/subq-savant-1.4",
+        "cost": {
+          "cache_read": 0,
+          "input": 0,
+          "output": 0
+        },
+        "description": "Subquadratic's long-context reasoning model that reads up to 4M tokens in one request, with tool calling, structured outputs, and image and PDF input",
+        "family": "subq-savant",
+        "id": "subq-savant-1.4-free",
+        "last_updated": "2026-12-06",
+        "limit": {
+          "context": 4194304,
+          "output": 4194304
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "SubQ Savant 1.4 Free",
+        "open_weights": false,
+        "provider": {
+          "api": "https://opencode.ai/inference/go/openai/v1",
+          "npm": "@ai-sdk/openai"
+        },
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-06",
+        "status": "beta",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
       }
     },
     "name": "OpenCode Go",
@@ -305715,8 +306519,8 @@
         "attachment": true,
         "canonical_model_id": "amazon/nova-2-lite-v1",
         "cost": {
-          "input": 0.3,
-          "output": 2.5
+          "input": 0.33,
+          "output": 2.75
         },
         "description": "Multimodal reasoning model for visual analysis, planning, and tool use",
         "family": "nova-lite",
@@ -305883,39 +306687,6 @@
         "structured_output": false,
         "temperature": true,
         "tool_call": true
-      },
-      "anthracite-org/magnum-v4-72b": {
-        "attachment": false,
-        "canonical_model_id": "anthracite-org/magnum-v4-72b",
-        "cost": {
-          "cache_read": 2.5,
-          "input": 2.5,
-          "output": 5
-        },
-        "description": "Open-weight instruction model for adaptable chat and self-hosted production workloads",
-        "family": "magnum",
-        "id": "anthracite-org/magnum-v4-72b",
-        "knowledge": "2024-06-30",
-        "last_updated": "2024-10-22",
-        "limit": {
-          "context": 32768,
-          "output": 4096
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Magnum v4 72B",
-        "open_weights": true,
-        "reasoning": false,
-        "release_date": "2024-10-22",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": false
       },
       "anthropic/claude-fable-5": {
         "attachment": true,
@@ -307218,8 +307989,8 @@
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-chat",
         "cost": {
-          "input": 0.2574,
-          "output": 1.0287
+          "input": 0.32,
+          "output": 0.89
         },
         "description": "DeepSeek chat model for instruction following, coding, and analysis",
         "family": "deepseek",
@@ -307228,7 +307999,7 @@
         "last_updated": "2026-02-28",
         "limit": {
           "context": 163840,
-          "output": 16000
+          "output": 16384
         },
         "modalities": {
           "input": [
@@ -307389,9 +308160,9 @@
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-v3.2",
         "cost": {
-          "cache_read": 0.13,
-          "input": 0.26,
-          "output": 0.38
+          "cache_read": 0.14,
+          "input": 0.259,
+          "output": 0.8
         },
         "description": "DeepSeek chat model for instruction following, coding, and analysis",
         "family": "deepseek",
@@ -307509,9 +308280,9 @@
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-v4-flash-0731",
         "cost": {
-          "cache_read": 0.035,
-          "input": 0.0458,
-          "output": 0.27
+          "cache_read": 0.015,
+          "input": 0.06,
+          "output": 0.18
         },
         "description": "Official DeepSeek V4 Flash release with enhanced agentic capabilities and integrated DSpark speculative decoding",
         "family": "deepseek-flash",
@@ -307597,9 +308368,9 @@
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-v4-pro",
         "cost": {
-          "cache_read": 0.21,
-          "input": 0.75726,
-          "output": 1.5005
+          "cache_read": 0.2,
+          "input": 0.89,
+          "output": 1.5069
         },
         "description": "Open MoE flagship with million-token context for coding and long agent runs",
         "family": "deepseek-pro",
@@ -309280,9 +310051,9 @@
         "attachment": true,
         "canonical_model_id": "google/gemma-4-26b-a4b-it",
         "cost": {
-          "cache_read": 0.05,
-          "input": 0.09,
-          "output": 0.3
+          "cache_read": 0.0375,
+          "input": 0.0675,
+          "output": 0.225
         },
         "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
         "family": "gemma",
@@ -309501,16 +310272,15 @@
         "attachment": false,
         "canonical_model_id": "gryphe/mythomax-l2-13b",
         "cost": {
-          "cache_read": 0.2,
-          "input": 0.3,
-          "output": 0.5
+          "input": 0.08,
+          "output": 0.11
         },
         "description": "Open-weight instruction model for adaptable chat and self-hosted production workloads",
         "family": "mythomax",
         "id": "gryphe/mythomax-l2-13b",
         "last_updated": "2023-08-10",
         "limit": {
-          "context": 8192,
+          "context": 4096,
           "output": 3200
         },
         "modalities": {
@@ -309952,39 +310722,6 @@
         "structured_output": true,
         "temperature": true,
         "tool_call": true
-      },
-      "mancer/weaver": {
-        "attachment": false,
-        "canonical_model_id": "mancer/weaver",
-        "cost": {
-          "cache_read": 0.3,
-          "input": 0.3,
-          "output": 0.5
-        },
-        "description": "General-purpose chat model for instruction following, writing, and analysis",
-        "family": "weaver",
-        "id": "mancer/weaver",
-        "knowledge": "2023-06-30",
-        "last_updated": "2023-08-02",
-        "limit": {
-          "context": 8000,
-          "output": 6000
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Weaver (alpha)",
-        "open_weights": false,
-        "reasoning": false,
-        "release_date": "2023-08-02",
-        "structured_output": false,
-        "temperature": true,
-        "tool_call": false
       },
       "meta-llama/llama-3.1-70b-instruct": {
         "attachment": false,
@@ -310905,40 +311642,6 @@
         "temperature": true,
         "tool_call": true
       },
-      "mistralai/devstral-2512": {
-        "attachment": true,
-        "canonical_model_id": "mistral/devstral-2512",
-        "cost": {
-          "cache_read": 0.04,
-          "input": 0.4,
-          "output": 2
-        },
-        "description": "Mistral coding agent model for repository tasks and software engineering workflows",
-        "family": "devstral",
-        "id": "mistralai/devstral-2512",
-        "knowledge": "2025-12",
-        "last_updated": "2025-12-09",
-        "limit": {
-          "context": 262144,
-          "output": 209715
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Devstral 2",
-        "open_weights": true,
-        "reasoning": false,
-        "release_date": "2025-12-09",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
       "mistralai/ministral-14b-2512": {
         "attachment": true,
         "canonical_model_id": "mistral/ministral-14b-2512",
@@ -311034,74 +311737,6 @@
         "open_weights": true,
         "reasoning": false,
         "release_date": "2025-12-02",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "mistralai/mistral-large": {
-        "attachment": true,
-        "canonical_model_id": "mistral/mistral-large",
-        "cost": {
-          "cache_read": 0.2,
-          "input": 2,
-          "output": 6
-        },
-        "description": "Flagship Mistral model for advanced reasoning, coding, and multilingual work",
-        "family": "mistral-large",
-        "id": "mistralai/mistral-large",
-        "knowledge": "2024-11-30",
-        "last_updated": "2024-02-26",
-        "limit": {
-          "context": 128000,
-          "output": 102400
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Mistral Large",
-        "open_weights": false,
-        "reasoning": false,
-        "release_date": "2024-02-26",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "mistralai/mistral-large-2407": {
-        "attachment": true,
-        "canonical_model_id": "mistral/mistral-large-2407",
-        "cost": {
-          "cache_read": 0.2,
-          "input": 2,
-          "output": 6
-        },
-        "description": "Flagship Mistral model for advanced reasoning, coding, and multilingual work",
-        "family": "mistral-large",
-        "id": "mistralai/mistral-large-2407",
-        "knowledge": "2024-03-31",
-        "last_updated": "2024-07-24",
-        "limit": {
-          "context": 131072,
-          "output": 104857
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Mistral Large 2407",
-        "open_weights": true,
-        "reasoning": false,
-        "release_date": "2024-07-24",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -311259,40 +311894,6 @@
         "temperature": true,
         "tool_call": true
       },
-      "mistralai/mistral-saba": {
-        "attachment": true,
-        "canonical_model_id": "mistral/mistral-saba",
-        "cost": {
-          "cache_read": 0.02,
-          "input": 0.2,
-          "output": 0.6
-        },
-        "description": "Mistral model for multilingual chat, reasoning, and tool-assisted workflows",
-        "family": "mistral",
-        "id": "mistralai/mistral-saba",
-        "knowledge": "2024-09-30",
-        "last_updated": "2025-02-17",
-        "limit": {
-          "context": 32768,
-          "output": 26214
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Saba",
-        "open_weights": false,
-        "reasoning": false,
-        "release_date": "2025-02-17",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
       "mistralai/mistral-small-24b-instruct-2501": {
         "attachment": false,
         "canonical_model_id": "mistral/mistral-small-24b-instruct-2501",
@@ -311434,40 +312035,6 @@
         "temperature": true,
         "tool_call": true
       },
-      "mistralai/mixtral-8x22b-instruct": {
-        "attachment": true,
-        "canonical_model_id": "mistral/mixtral-8x22b-instruct",
-        "cost": {
-          "cache_read": 0.2,
-          "input": 2,
-          "output": 6
-        },
-        "description": "Mistral model for multilingual chat, reasoning, and tool-assisted workflows",
-        "family": "mixtral",
-        "id": "mistralai/mixtral-8x22b-instruct",
-        "knowledge": "2024-01-31",
-        "last_updated": "2024-04-17",
-        "limit": {
-          "context": 65536,
-          "output": 52428
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Mixtral 8x22B Instruct",
-        "open_weights": true,
-        "reasoning": false,
-        "release_date": "2024-04-17",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
       "mistralai/pixtral-large-2502": {
         "attachment": true,
         "canonical_model_id": "mistral/pixtral-large-2502",
@@ -311580,9 +312147,9 @@
         "attachment": true,
         "canonical_model_id": "moonshotai/kimi-k2.6",
         "cost": {
-          "cache_read": 0.15,
-          "input": 0.65,
-          "output": 3.41
+          "cache_read": 0.16,
+          "input": 0.95,
+          "output": 4
         },
         "description": "Multimodal Kimi workhorse for agent loops, coding tasks, and visual context",
         "family": "kimi",
@@ -311659,7 +312226,7 @@
         "cost": {
           "cache_read": 0.182,
           "input": 0.192,
-          "output": 16
+          "output": 15.9
         },
         "description": "Kimi multimodal agent model for visual understanding, coding, and planning",
         "family": "kimi",
@@ -311704,7 +312271,7 @@
         "cost": {
           "cache_read": 0.18,
           "input": 0.253,
-          "output": 8.8
+          "output": 8.1
         },
         "description": "Kimi multimodal agent model for visual understanding, coding, and planning",
         "family": "kimi-pro",
@@ -312247,100 +312814,6 @@
         "temperature": true,
         "tool_call": true
       },
-      "openai/gpt-3.5-turbo-0613": {
-        "attachment": false,
-        "cost": {
-          "input": 1,
-          "output": 2
-        },
-        "description": "Compact GPT model for low-latency assistance and high-volume workloads",
-        "family": "gpt",
-        "id": "openai/gpt-3.5-turbo-0613",
-        "knowledge": "2021-09-30",
-        "last_updated": "2024-01-25",
-        "limit": {
-          "context": 4095,
-          "output": 3685
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "GPT-3.5 Turbo (older v0613)",
-        "open_weights": false,
-        "reasoning": false,
-        "release_date": "2024-01-25",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "openai/gpt-3.5-turbo-16k": {
-        "attachment": false,
-        "cost": {
-          "input": 3,
-          "output": 4
-        },
-        "description": "Compact GPT model for low-latency assistance and high-volume workloads",
-        "family": "gpt",
-        "id": "openai/gpt-3.5-turbo-16k",
-        "knowledge": "2021-09-30",
-        "last_updated": "2023-08-28",
-        "limit": {
-          "context": 16385,
-          "output": 4096
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "GPT-3.5 Turbo 16k",
-        "open_weights": false,
-        "reasoning": false,
-        "release_date": "2023-08-28",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "openai/gpt-4": {
-        "attachment": false,
-        "canonical_model_id": "openai/gpt-4",
-        "cost": {
-          "input": 30,
-          "output": 60
-        },
-        "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
-        "family": "gpt",
-        "id": "openai/gpt-4",
-        "knowledge": "2023-11",
-        "last_updated": "2024-04-09",
-        "limit": {
-          "context": 8191,
-          "output": 4096
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "GPT-4",
-        "open_weights": false,
-        "reasoning": false,
-        "release_date": "2023-11-06",
-        "structured_output": false,
-        "temperature": true,
-        "tool_call": true
-      },
       "openai/gpt-4.1": {
         "attachment": true,
         "canonical_model_id": "openai/gpt-4.1",
@@ -312352,7 +312825,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "openai/gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -312387,7 +312860,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "openai/gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -312422,7 +312895,7 @@
         "description": "Tiny GPT-4.1 option for classification, routing, and very high-volume tasks",
         "family": "gpt-nano",
         "id": "openai/gpt-4.1-nano",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -312457,7 +312930,7 @@
         "description": "Omni-era GPT for multimodal chat, practical coding, and general assistants",
         "family": "gpt",
         "id": "openai/gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -312491,7 +312964,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "openai/gpt-4o-2024-05-13",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-05-13",
         "limit": {
           "context": 128000,
@@ -312526,7 +312999,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "openai/gpt-4o-2024-08-06",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -312561,7 +313034,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "openai/gpt-4o-2024-11-20",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-11-20",
         "limit": {
           "context": 128000,
@@ -312596,7 +313069,7 @@
         "description": "Small omni GPT for cheap multimodal assistance and production-scale traffic",
         "family": "gpt-mini",
         "id": "openai/gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -312631,7 +313104,7 @@
         "description": "Compact GPT model for low-latency assistance and high-volume workloads",
         "family": "gpt-mini",
         "id": "openai/gpt-4o-mini-2024-07-18",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -315104,9 +315577,8 @@
         "attachment": false,
         "canonical_model_id": "openai/gpt-oss-120b",
         "cost": {
-          "cache_read": 0.03,
-          "input": 0.03,
-          "output": 0.187
+          "input": 0.09,
+          "output": 0.36
         },
         "description": "Open GPT reasoning model for self-hosted agents and controllable deployments",
         "family": "gpt-oss",
@@ -315147,9 +315619,9 @@
         "attachment": false,
         "canonical_model_id": "openai/gpt-oss-20b",
         "cost": {
-          "cache_read": 0.09,
-          "input": 0.17,
-          "output": 0.36
+          "cache_read": 0.03,
+          "input": 0.03,
+          "output": 0.13
         },
         "description": "Open-weight GPT model for self-hosted reasoning and instruction-following workloads",
         "family": "gpt-oss",
@@ -315158,7 +315630,7 @@
         "last_updated": "2025-08-05",
         "limit": {
           "context": 131072,
-          "output": 65536
+          "output": 131072
         },
         "modalities": {
           "input": [
@@ -315239,7 +315711,7 @@
         "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
         "family": "o",
         "id": "openai/o3",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -315279,7 +315751,7 @@
         "description": "High-effort o3 tier for difficult technical reasoning and careful answers",
         "family": "o-pro",
         "id": "openai/o3-pro",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-06-10",
         "limit": {
           "context": 200000,
@@ -316820,9 +317292,9 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen3.6-35b-a3b",
         "cost": {
-          "cache_read": 0.105,
-          "input": 0.117,
-          "output": 0.875
+          "cache_read": 0.104,
+          "input": 0.116,
+          "output": 0.867
         },
         "description": "Open multimodal Qwen MoE for local agents that need vision, audio, and code",
         "family": "qwen",
@@ -318095,6 +318567,47 @@
         "temperature": false,
         "tool_call": true
       },
+      "stealth/tinsel-alpha": {
+        "attachment": true,
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "description": "Multimodal reasoning model for visual analysis, planning, and tool use",
+        "id": "stealth/tinsel-alpha",
+        "last_updated": "2026-12-04",
+        "limit": {
+          "context": 1048576,
+          "output": 943718
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Tinsel Alpha",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-04",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "stepfun/step-3.7-flash": {
         "attachment": true,
         "canonical_model_id": "stepfun/step-3.7-flash",
@@ -318328,9 +318841,9 @@
         "attachment": true,
         "canonical_model_id": "tencent/hy4",
         "cost": {
-          "cache_read": 0.021,
-          "input": 0.417,
-          "output": 1.2505
+          "cache_read": 0.042,
+          "input": 0.834,
+          "output": 2.501
         },
         "description": "Tencent Hy reasoning model for coding, instruction following, and agent tasks",
         "family": "hy",
@@ -318774,39 +319287,6 @@
         "reasoning": true,
         "reasoning_options": [],
         "release_date": "2025-07-02",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": false
-      },
-      "undi95/remm-slerp-l2-13b": {
-        "attachment": false,
-        "canonical_model_id": "undi95/remm-slerp-l2-13b",
-        "cost": {
-          "cache_read": 0.2,
-          "input": 0.3,
-          "output": 0.5
-        },
-        "description": "Open-weight instruction model for adaptable chat and self-hosted production workloads",
-        "family": "remm",
-        "id": "undi95/remm-slerp-l2-13b",
-        "knowledge": "2023-06-30",
-        "last_updated": "2023-07-22",
-        "limit": {
-          "context": 6144,
-          "output": 5529
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "ReMM SLERP 13B",
-        "open_weights": true,
-        "reasoning": false,
-        "release_date": "2023-07-22",
         "structured_output": true,
         "temperature": true,
         "tool_call": false
@@ -326735,7 +327215,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "openai/gpt-4",
-        "knowledge": "2023-11",
+        "knowledge": "2023-12",
         "last_updated": "2024-04-09",
         "limit": {
           "context": 8192,
@@ -326801,7 +327281,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "openai/gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -326836,7 +327316,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "openai/gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -326871,7 +327351,7 @@
         "description": "Tiny GPT-4.1 option for classification, routing, and very high-volume tasks",
         "family": "gpt-nano",
         "id": "openai/gpt-4.1-nano",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -326905,7 +327385,7 @@
         "description": "Omni-era GPT for multimodal chat, practical coding, and general assistants",
         "family": "gpt",
         "id": "openai/gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -326939,7 +327419,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "openai/gpt-4o-2024-05-13",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-05-13",
         "limit": {
           "context": 128000,
@@ -326973,7 +327453,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "openai/gpt-4o-2024-08-06",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -327007,7 +327487,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "openai/gpt-4o-2024-11-20",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-11-20",
         "limit": {
           "context": 128000,
@@ -327041,7 +327521,7 @@
         "description": "Small omni GPT for cheap multimodal assistance and production-scale traffic",
         "family": "gpt-mini",
         "id": "openai/gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -330254,9 +330734,9 @@
         "attachment": false,
         "canonical_model_id": "zhipuai/glm-5.3",
         "cost": {
-          "cache_read": 0.234,
-          "input": 1.26,
-          "output": 3.96
+          "cache_read": 0.26,
+          "input": 1.4,
+          "output": 4.4
         },
         "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
         "family": "glm",
@@ -339390,7 +339870,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "openai/gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -339423,7 +339903,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "openai/gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -339456,7 +339936,7 @@
         "description": "Tiny GPT-4.1 option for classification, routing, and very high-volume tasks",
         "family": "gpt-nano",
         "id": "openai/gpt-4.1-nano",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -339485,7 +339965,7 @@
         "description": "Omni-era GPT for multimodal chat, practical coding, and general assistants",
         "family": "gpt",
         "id": "openai/gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -339518,7 +339998,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "openai/gpt-4o-aug",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -339551,7 +340031,7 @@
         "description": "Small omni GPT for cheap multimodal assistance and production-scale traffic",
         "family": "gpt-mini",
         "id": "openai/gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 124096,
@@ -340784,7 +341264,7 @@
         "description": "O-series reasoning model for hard analysis, math, coding, and planning",
         "family": "o",
         "id": "openai/o1",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-12-05",
         "limit": {
           "context": 200000,
@@ -340827,7 +341307,7 @@
         "description": "O-series reasoning model for hard analysis, math, coding, and planning",
         "family": "o-pro",
         "id": "openai/o1-pro",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2025-03-19",
         "limit": {
           "context": 200000,
@@ -340871,7 +341351,7 @@
         "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
         "family": "o",
         "id": "openai/o3",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -340914,7 +341394,7 @@
         "description": "Research model for long-horizon investigation, synthesis, and analytical reports",
         "family": "o-deep-research",
         "id": "openai/o3-deep-research",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-06-26",
         "limit": {
           "context": 200000,
@@ -340947,7 +341427,7 @@
         "description": "Smaller o-series reasoner for economical coding, math, and planning tasks",
         "family": "o-mini",
         "id": "openai/o3-mini",
-        "knowledge": "2024-05",
+        "knowledge": "2023-10",
         "last_updated": "2025-01-29",
         "limit": {
           "context": 200000,
@@ -340990,7 +341470,7 @@
         "description": "Smaller o-series reasoner for economical coding, math, and planning tasks",
         "family": "o-mini",
         "id": "openai/o3-mini-high",
-        "knowledge": "2024-05",
+        "knowledge": "2023-10",
         "last_updated": "2025-01-29",
         "limit": {
           "context": 200000,
@@ -341024,7 +341504,7 @@
         "description": "High-effort o3 tier for difficult technical reasoning and careful answers",
         "family": "o-pro",
         "id": "openai/o3-pro",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-06-10",
         "limit": {
           "context": 200000,
@@ -341067,7 +341547,7 @@
         "description": "Fast o-series model for compact reasoning, coding, and tool use",
         "family": "o-mini",
         "id": "openai/o4-mini",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -341111,7 +341591,7 @@
         "description": "Research model for long-horizon investigation, synthesis, and analytical reports",
         "family": "o-deep-research-mini",
         "id": "openai/o4-mini-deep-research",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-06-26",
         "limit": {
           "context": 200000,
@@ -343893,7 +344373,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "openai/gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -343926,7 +344406,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "openai/gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -343959,7 +344439,7 @@
         "description": "Tiny GPT-4.1 option for classification, routing, and very high-volume tasks",
         "family": "gpt-nano",
         "id": "openai/gpt-4.1-nano",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -343992,7 +344472,7 @@
         "description": "Omni-era GPT for multimodal chat, practical coding, and general assistants",
         "family": "gpt",
         "id": "openai/gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -344025,7 +344505,7 @@
         "description": "Small omni GPT for cheap multimodal assistance and production-scale traffic",
         "family": "gpt-mini",
         "id": "openai/gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -354469,7 +354949,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "gpt-4.1-mini@eu",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -354504,7 +354984,7 @@
         "description": "Tiny GPT-4.1 option for classification, routing, and very high-volume tasks",
         "family": "gpt-nano",
         "id": "gpt-4.1-nano@eu",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -354538,7 +355018,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "gpt-4.1@eu",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -354573,7 +355053,7 @@
         "description": "Small omni GPT for cheap multimodal assistance and production-scale traffic",
         "family": "gpt-mini",
         "id": "gpt-4o-mini@eu",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -362216,8 +362696,8 @@
         "id": "GLM-5.3",
         "last_updated": "2026-08-14",
         "limit": {
-          "context": 1048576,
-          "output": 1048576
+          "context": 131072,
+          "output": 131072
         },
         "modalities": {
           "input": [
@@ -371563,7 +372043,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "openai-gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 128000,
@@ -385900,7 +386380,7 @@
         "description": "Small omni GPT for cheap multimodal assistance and production-scale traffic",
         "family": "gpt-mini",
         "id": "openai/gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -401314,7 +401794,7 @@
         "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
         "family": "gpt",
         "id": "openai-gpt-4o-2024-11-20",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-11-20",
         "limit": {
           "context": 128000,
@@ -401349,7 +401829,7 @@
         "description": "Small omni GPT for cheap multimodal assistance and production-scale traffic",
         "family": "gpt-mini",
         "id": "openai-gpt-4o-mini-2024-07-18",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -413363,7 +413843,7 @@
         },
         "family": "gpt",
         "id": "openai/gpt-4.1",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -413399,7 +413879,7 @@
         "description": "Long-lived GPT workhorse for coding, instruction following, and production apps",
         "family": "gpt",
         "id": "openai/gpt-4.1-fast",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -413451,7 +413931,7 @@
         },
         "family": "gpt-mini",
         "id": "openai/gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -413487,7 +413967,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "openai/gpt-4.1-mini-fast",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -413539,7 +414019,7 @@
         },
         "family": "gpt-nano",
         "id": "openai/gpt-4.1-nano",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
@@ -413592,7 +414072,7 @@
         },
         "family": "gpt",
         "id": "openai/gpt-4o",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -413628,7 +414108,7 @@
         "description": "Omni-era GPT for multimodal chat, practical coding, and general assistants",
         "family": "gpt",
         "id": "openai/gpt-4o-fast",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-08-06",
         "limit": {
           "context": 128000,
@@ -413680,7 +414160,7 @@
         },
         "family": "gpt-mini",
         "id": "openai/gpt-4o-mini",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -413716,7 +414196,7 @@
         "description": "Small omni GPT for cheap multimodal assistance and production-scale traffic",
         "family": "gpt-mini",
         "id": "openai/gpt-4o-mini-fast",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-07-18",
         "limit": {
           "context": 128000,
@@ -417072,7 +417552,7 @@
         "description": "O-series reasoning model for hard analysis, math, coding, and planning",
         "family": "o",
         "id": "openai/o1",
-        "knowledge": "2023-09",
+        "knowledge": "2023-10",
         "last_updated": "2024-12-05",
         "limit": {
           "context": 200000,
@@ -417147,7 +417627,7 @@
         },
         "family": "o",
         "id": "openai/o3",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -417193,7 +417673,7 @@
         "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
         "family": "o",
         "id": "openai/o3-fast",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -417239,7 +417719,7 @@
         "description": "Smaller o-series reasoner for economical coding, math, and planning tasks",
         "family": "o-mini",
         "id": "openai/o3-mini",
-        "knowledge": "2024-05",
+        "knowledge": "2023-10",
         "last_updated": "2025-01-29",
         "limit": {
           "context": 200000,
@@ -417283,7 +417763,7 @@
         "description": "High-effort o3 tier for difficult technical reasoning and careful answers",
         "family": "o-pro",
         "id": "openai/o3-pro",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-06-10",
         "limit": {
           "context": 200000,
@@ -417357,7 +417837,7 @@
         },
         "family": "o-mini",
         "id": "openai/o4-mini",
-        "knowledge": "2024-05",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-16",
         "limit": {
           "context": 200000,
@@ -419396,6 +419876,43 @@
           }
         ],
         "release_date": "2026-10-07",
+        "tool_call": true
+      },
+      "stealth/tinsel-alpha": {
+        "attachment": true,
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "description": "Multimodal reasoning model for visual analysis, planning, and tool use",
+        "id": "stealth/tinsel-alpha",
+        "last_updated": "2026-12-04",
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Tinsel Alpha",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-04",
         "tool_call": true
       },
       "stepfun/step-3.7-flash": {
@@ -423515,6 +424032,7 @@
           "input": [
             "text",
             "image",
+            "video",
             "pdf"
           ],
           "output": [
@@ -423564,6 +424082,7 @@
           "input": [
             "text",
             "image",
+            "video",
             "pdf"
           ],
           "output": [
@@ -423613,6 +424132,7 @@
           "input": [
             "text",
             "image",
+            "video",
             "pdf"
           ],
           "output": [
@@ -424594,7 +425114,8 @@
         "modalities": {
           "input": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "output": [
             "text"
@@ -424644,7 +425165,8 @@
         "modalities": {
           "input": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "output": [
             "text"
@@ -438071,7 +438593,7 @@
         "description": "Affordable GPT-4.1 lane for fast coding help and structured extraction",
         "family": "gpt-mini",
         "id": "gpt-4.1-mini",
-        "knowledge": "2024-04",
+        "knowledge": "2024-06",
         "last_updated": "2025-04-14",
         "limit": {
           "context": 1047576,
