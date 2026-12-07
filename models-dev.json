@@ -3066,7 +3066,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -6524,7 +6524,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -6560,7 +6560,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -22655,7 +22655,7 @@
         "interleaved": {
           "field": "reasoning_details"
         },
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -22704,7 +22704,7 @@
         "interleaved": {
           "field": "reasoning_details"
         },
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -48236,7 +48236,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "openai/gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -52534,7 +52534,7 @@
         "description": "Compact GPT model for low-latency assistance and high-volume workloads",
         "family": "gpt-mini",
         "id": "gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -52579,7 +52579,7 @@
         "description": "Compact GPT model for low-latency assistance and high-volume workloads",
         "family": "gpt-nano",
         "id": "gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -57243,7 +57243,7 @@
         "description": "Compact GPT model for low-latency assistance and high-volume workloads",
         "family": "gpt-mini",
         "id": "gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -57288,7 +57288,7 @@
         "description": "Compact GPT model for low-latency assistance and high-volume workloads",
         "family": "gpt-nano",
         "id": "gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -60904,6 +60904,9 @@
         "description": "GLM vision model for visual reasoning, documents, and multimodal agents",
         "family": "glm",
         "id": "zai-org/GLM-5.3-Fast",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
         "last_updated": "2026-08-14",
         "limit": {
           "context": 1048576,
@@ -66185,60 +66188,13 @@
         "temperature": true,
         "tool_call": true
       },
-      "OpenUncensored/Inkling-2-Mini-Uncensored-TEE": {
-        "attachment": true,
-        "canonical_model_id": "thinkingmachines/inkling-2-mini",
-        "cost": {
-          "cache_read": 0.01,
-          "input": 0.1,
-          "output": 0.4
-        },
-        "description": "Looped MoE reasoning model (26.4B total, 3.4B active) for agentic coding, vision, and knowledge work",
-        "family": "inkling-mini",
-        "id": "OpenUncensored/Inkling-2-Mini-Uncensored-TEE",
-        "last_updated": "2026-11-20",
-        "limit": {
-          "context": 262144,
-          "output": 65536
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Inkling 2 Mini Uncensored TEE",
-        "open_weights": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "none",
-              "minimal",
-              "low",
-              "medium",
-              "high",
-              "xhigh",
-              "max"
-            ]
-          }
-        ],
-        "release_date": "2026-11-20",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
       "Qwen/Qwen3.5-27B-TEE": {
         "attachment": true,
         "canonical_model_id": "alibaba/qwen3.5-27b",
         "cost": {
-          "cache_read": 0.02,
-          "input": 0.2,
-          "output": 1.75
+          "cache_read": 0.018,
+          "input": 0.18,
+          "output": 1.5
         },
         "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
         "family": "qwen",
@@ -67079,9 +67035,9 @@
         "attachment": true,
         "canonical_model_id": "thinkingmachines/inkling-2-mini",
         "cost": {
-          "cache_read": 0.0035,
-          "input": 0.035,
-          "output": 0.14
+          "cache_read": 0.0025,
+          "input": 0.025,
+          "output": 0.1
         },
         "description": "Looped MoE reasoning model (26.4B total, 3.4B active) for agentic coding, vision, and knowledge work",
         "family": "inkling-mini",
@@ -67125,9 +67081,9 @@
         "attachment": false,
         "canonical_model_id": "zhipuai/glm-5.1",
         "cost": {
-          "cache_read": 0.09,
-          "input": 0.9,
-          "output": 2.9
+          "cache_read": 0.085,
+          "input": 0.85,
+          "output": 2.75
         },
         "description": "Strong GLM coding model for agentic engineering, terminals, and repository generation",
         "family": "glm",
@@ -67245,9 +67201,9 @@
         "attachment": false,
         "canonical_model_id": "zhipuai/glm-5.2",
         "cost": {
-          "cache_read": 0.105,
-          "input": 1.05,
-          "output": 3.35
+          "cache_read": 0.03,
+          "input": 0.3,
+          "output": 1
         },
         "description": "Open flagship GLM for long-horizon coding agents and million-token context work",
         "family": "glm",
@@ -71376,7 +71332,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "openai/gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 128000,
@@ -71425,7 +71381,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "openai/gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 128000,
@@ -81258,7 +81214,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -81305,7 +81261,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -88086,7 +88042,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -88131,7 +88087,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -96790,6 +96746,7 @@
           }
         ],
         "release_date": "2026-08-13",
+        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -98016,7 +97973,7 @@
         },
         "family": "gpt-mini",
         "id": "databricks-gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -98063,7 +98020,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "databricks-gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -98802,6 +98759,7 @@
           {
             "type": "effort",
             "values": [
+              "none",
               "low",
               "high",
               "max"
@@ -99471,7 +99429,11 @@
         "name": "Qwen3 14B",
         "open_weights": true,
         "reasoning": true,
-        "reasoning_options": [],
+        "reasoning_options": [
+          {
+            "type": "toggle"
+          }
+        ],
         "release_date": "2025-04-28",
         "structured_output": true,
         "temperature": true,
@@ -99534,7 +99496,11 @@
         "name": "Qwen3 30B A3B",
         "open_weights": true,
         "reasoning": true,
-        "reasoning_options": [],
+        "reasoning_options": [
+          {
+            "type": "toggle"
+          }
+        ],
         "release_date": "2025-04-28",
         "structured_output": true,
         "temperature": true,
@@ -99566,7 +99532,11 @@
         "name": "Qwen3 32B",
         "open_weights": true,
         "reasoning": true,
-        "reasoning_options": [],
+        "reasoning_options": [
+          {
+            "type": "toggle"
+          }
+        ],
         "release_date": "2025-04-28",
         "structured_output": true,
         "temperature": true,
@@ -99728,7 +99698,11 @@
         "name": "Qwen3.5 27B",
         "open_weights": true,
         "reasoning": true,
-        "reasoning_options": [],
+        "reasoning_options": [
+          {
+            "type": "toggle"
+          }
+        ],
         "release_date": "2026-02-23",
         "structured_output": true,
         "temperature": true,
@@ -99764,7 +99738,11 @@
         "name": "Qwen 3.5 35B A3B",
         "open_weights": true,
         "reasoning": true,
-        "reasoning_options": [],
+        "reasoning_options": [
+          {
+            "type": "toggle"
+          }
+        ],
         "release_date": "2026-02-23",
         "structured_output": true,
         "temperature": true,
@@ -99800,7 +99778,11 @@
         "name": "Qwen 3.5 397B A17B",
         "open_weights": true,
         "reasoning": true,
-        "reasoning_options": [],
+        "reasoning_options": [
+          {
+            "type": "toggle"
+          }
+        ],
         "release_date": "2026-02-15",
         "structured_output": true,
         "temperature": true,
@@ -99834,7 +99816,11 @@
         "name": "Qwen3.5 9B",
         "open_weights": true,
         "reasoning": true,
-        "reasoning_options": [],
+        "reasoning_options": [
+          {
+            "type": "toggle"
+          }
+        ],
         "release_date": "2026-02-23",
         "structured_output": true,
         "temperature": true,
@@ -99868,7 +99854,11 @@
         "name": "Qwen3.6 27B",
         "open_weights": true,
         "reasoning": true,
-        "reasoning_options": [],
+        "reasoning_options": [
+          {
+            "type": "toggle"
+          }
+        ],
         "release_date": "2026-04-22",
         "structured_output": true,
         "temperature": true,
@@ -99903,7 +99893,11 @@
         "name": "Qwen3.6 35B A3B",
         "open_weights": true,
         "reasoning": true,
-        "reasoning_options": [],
+        "reasoning_options": [
+          {
+            "type": "toggle"
+          }
+        ],
         "release_date": "2026-04-17",
         "structured_output": true,
         "temperature": true,
@@ -101619,6 +101613,7 @@
           {
             "type": "effort",
             "values": [
+              "none",
               "low",
               "high",
               "max"
@@ -101662,6 +101657,7 @@
           {
             "type": "effort",
             "values": [
+              "none",
               "low",
               "high",
               "max"
@@ -104844,7 +104840,7 @@
         "description": "Compact GPT model for low-latency assistance and high-volume workloads",
         "family": "gpt-mini",
         "id": "openai-gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -104890,7 +104886,7 @@
         "description": "Compact GPT model for low-latency assistance and high-volume workloads",
         "family": "gpt-nano",
         "id": "openai-gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -112352,7 +112348,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -112400,7 +112396,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -114336,7 +114332,7 @@
           }
         ],
         "release_date": "2026-08-25",
-        "structured_output": false,
+        "structured_output": true,
         "temperature": true,
         "tool_call": true
       },
@@ -116440,9 +116436,9 @@
         "attachment": true,
         "canonical_model_id": "mistral/mistral-large-latest",
         "cost": {
-          "cache_read": 0.2,
-          "input": 2,
-          "output": 6
+          "cache_read": 0.07,
+          "input": 0.7,
+          "output": 2.1
         },
         "description": "Flagship Mistral model for advanced reasoning, coding, and multilingual work",
         "family": "mistral-large",
@@ -125903,7 +125899,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "openai/gpt-5-mini",
-        "knowledge": "2024-10-01",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -125947,7 +125943,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "openai/gpt-5-nano",
-        "knowledge": "2024-10-01",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -133049,7 +133045,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -135743,7 +135739,7 @@
         "description": "Chat-tuned GPT model for conversational assistance, writing, and tool workflows",
         "family": "gpt-mini",
         "id": "duo-chat-gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -146037,7 +146033,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "gpt-5-mini",
-        "knowledge": "2025-01",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -146082,7 +146078,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "gpt-5-nano",
-        "knowledge": "2025-01",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -150136,6 +150132,39 @@
         "temperature": true,
         "tool_call": true
       },
+      "LiquidAI/LFM3-1.7B": {
+        "attachment": false,
+        "canonical_model_id": "liquid/lfm3-1.7b",
+        "cost": {
+          "cache_read": 0.02,
+          "input": 0.08,
+          "output": 0.2
+        },
+        "description": "Small open Liquid reasoning model for local agents, tool calling and structured outputs",
+        "family": "lfm",
+        "id": "LiquidAI/LFM3-1.7B",
+        "last_updated": "2026-10-27",
+        "limit": {
+          "context": 262144,
+          "output": 8192
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "LFM3-1.7B",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [],
+        "release_date": "2026-10-27",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "MiniMaxAI/MiniMax-M2.5": {
         "attachment": false,
         "canonical_model_id": "minimax/MiniMax-M2.5",
@@ -150611,16 +150640,16 @@
         "attachment": false,
         "canonical_model_id": "alibaba/qwen3-coder-480b-a35b-instruct",
         "cost": {
-          "cache_read": 0.1,
-          "input": 0.3,
-          "output": 1
+          "cache_read": 0.04,
+          "input": 0.35,
+          "output": 1.5
         },
         "description": "Open Qwen coding heavyweight for repository reasoning and agentic engineering",
         "family": "qwen-coder",
         "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
         "last_updated": "2025-07-22",
         "limit": {
-          "context": 262144,
+          "context": 256000,
           "output": 65536
         },
         "modalities": {
@@ -151052,9 +151081,9 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen3.6-35b-a3b",
         "cost": {
-          "cache_read": 0.097,
-          "input": 0.107,
-          "output": 0.805
+          "cache_read": 0.035,
+          "input": 0.1,
+          "output": 0.89
         },
         "description": "Open multimodal Qwen MoE for local agents that need vision, audio, and code",
         "family": "qwen",
@@ -151739,9 +151768,9 @@
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-v4-flash-0731",
         "cost": {
-          "cache_read": 0.014,
-          "input": 0.07,
-          "output": 0.14
+          "cache_read": 0.015,
+          "input": 0.06,
+          "output": 0.18
         },
         "description": "Official DeepSeek V4 Flash release with enhanced agentic capabilities and integrated DSpark speculative decoding",
         "family": "deepseek-flash",
@@ -151964,9 +151993,9 @@
         "attachment": true,
         "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017",
         "cost": {
-          "cache_read": 0.0021,
-          "input": 0.051,
-          "output": 0.25
+          "cache_read": 0.0025,
+          "input": 0.045,
+          "output": 0.27
         },
         "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
         "family": "deepseek-flash",
@@ -153802,8 +153831,9 @@
         "attachment": false,
         "canonical_model_id": "zhipuai/glm-5.2",
         "cost": {
-          "input": 0.0069,
-          "output": 2.61
+          "cache_read": 0.105,
+          "input": 0.5625,
+          "output": 1.8
         },
         "description": "Open flagship GLM for long-horizon coding agents and million-token context work",
         "family": "glm",
@@ -156300,7 +156330,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "openai/gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -156346,7 +156376,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "openai/gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -163898,7 +163928,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -163944,7 +163974,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -172495,9 +172525,9 @@
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-v3.2",
         "cost": {
-          "cache_read": 0.14,
-          "input": 0.259,
-          "output": 0.8
+          "cache_read": 0.028,
+          "input": 0.28,
+          "output": 0.42
         },
         "description": "DeepSeek chat model for instruction following, coding, and analysis",
         "family": "deepseek",
@@ -172505,8 +172535,8 @@
         "knowledge": "2024-07",
         "last_updated": "2025-12-01",
         "limit": {
-          "context": 163840,
-          "output": 147456
+          "context": 131072,
+          "output": 65536
         },
         "modalities": {
           "input": [
@@ -172795,8 +172825,8 @@
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-v4-pro-0813",
         "cost": {
-          "cache_read": 0.13,
-          "input": 0.1307,
+          "cache_read": 0.3,
+          "input": 0.3,
           "output": 4.4
         },
         "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
@@ -174708,7 +174738,7 @@
         "last_updated": "2025-03-12",
         "limit": {
           "context": 131072,
-          "output": 117964
+          "output": 16384
         },
         "modalities": {
           "input": [
@@ -174765,9 +174795,9 @@
         "attachment": true,
         "canonical_model_id": "google/gemma-4-26b-a4b-it",
         "cost": {
-          "cache_read": 0.022,
-          "input": 0.044,
-          "output": 0.158
+          "cache_read": 0.004,
+          "input": 0.04,
+          "output": 0.15
         },
         "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
         "family": "gemma",
@@ -175724,6 +175754,7 @@
       },
       "liquid/lfm-3-1.7b": {
         "attachment": false,
+        "canonical_model_id": "liquid/lfm3-1.7b",
         "cost": {
           "cache_read": 0.02,
           "input": 0.08,
@@ -175732,7 +175763,7 @@
         "description": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may be retained and used...",
         "family": "lfm",
         "id": "liquid/lfm-3-1.7b",
-        "last_updated": "2026-11-06",
+        "last_updated": "2026-10-27",
         "limit": {
           "context": 262144,
           "output": 8192
@@ -175746,7 +175777,7 @@
           ]
         },
         "name": "LiquidAI: LFM3-1.7B",
-        "open_weights": false,
+        "open_weights": true,
         "reasoning": true,
         "reasoning_options": [
           {
@@ -175756,13 +175787,14 @@
             ]
           }
         ],
-        "release_date": "2026-11-06",
+        "release_date": "2026-10-27",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
       },
       "liquid/lfm-3-1.7b:free": {
         "attachment": false,
+        "canonical_model_id": "liquid/lfm3-1.7b",
         "cost": {
           "input": 0,
           "output": 0
@@ -175770,7 +175802,7 @@
         "description": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may be retained and used...",
         "family": "lfm-free",
         "id": "liquid/lfm-3-1.7b:free",
-        "last_updated": "2026-11-06",
+        "last_updated": "2026-10-27",
         "limit": {
           "context": 262144,
           "output": 8192
@@ -175784,7 +175816,7 @@
           ]
         },
         "name": "LiquidAI: LFM3-1.7B (free)",
-        "open_weights": false,
+        "open_weights": true,
         "reasoning": true,
         "reasoning_options": [
           {
@@ -175794,7 +175826,7 @@
             ]
           }
         ],
-        "release_date": "2026-11-06",
+        "release_date": "2026-10-27",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -179129,7 +179161,7 @@
         "description": "Compact GPT model for low-latency assistance and high-volume workloads",
         "family": "gpt-mini",
         "id": "openai/gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -179178,7 +179210,7 @@
         "description": "GPT-5 mini is a cost optimized model that excels at reasoning/chat tasks. It offers an optimal balance between speed, cost, and capability.",
         "family": "gpt-mini",
         "id": "openai/gpt-5-mini-fast",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -179225,7 +179257,7 @@
         "description": "Compact GPT model for low-latency assistance and high-volume workloads",
         "family": "gpt-nano",
         "id": "openai/gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -183712,8 +183744,9 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen3.5-27b",
         "cost": {
-          "input": 0.195,
-          "output": 1.56
+          "cache_read": 0.018,
+          "input": 0.18,
+          "output": 1.5
         },
         "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
         "family": "qwen",
@@ -183840,9 +183873,9 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen3.5-9b",
         "cost": {
-          "cache_read": 0.036,
-          "input": 0.04,
-          "output": 0.059
+          "cache_read": 0.03825,
+          "input": 0.0425,
+          "output": 0.0625
         },
         "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
         "family": "qwen",
@@ -184453,9 +184486,9 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen3.8-27b",
         "cost": {
-          "cache_read": 0.0039,
-          "input": 0.039,
-          "output": 1.25
+          "cache_read": 0.0175,
+          "input": 0.035,
+          "output": 1.5
         },
         "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
         "family": "qwen",
@@ -185803,9 +185836,9 @@
       "subquadratic/subq-savant-1.4": {
         "attachment": true,
         "cost": {
-          "cache_read": 0.01,
-          "input": 0.1,
-          "output": 0.5,
+          "cache_read": 0,
+          "input": 0,
+          "output": 0,
           "reasoning": 0
         },
         "description": "SubQ Savant 1.4 is Subquadratic's long-context reasoning model. It reads up to 4,194,304 tokens in one request, always reasons before it answers, and supports tool calling, JSON schema structured outputs, and image and PDF input.",
@@ -186351,9 +186384,9 @@
         "attachment": true,
         "canonical_model_id": "thinkingmachines/inkling-2-mini",
         "cost": {
-          "cache_read": 0.01176,
-          "input": 0.02625,
-          "output": 0.105
+          "cache_read": 0.0025,
+          "input": 0.025,
+          "output": 0.1
         },
         "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
         "family": "inkling-mini",
@@ -187994,7 +188027,7 @@
         "last_updated": "2026-08-26",
         "limit": {
           "context": 1048576,
-          "output": 943718
+          "output": 131072
         },
         "modalities": {
           "input": [
@@ -188559,8 +188592,8 @@
       "~deepseek/deepseek-pro-latest": {
         "attachment": false,
         "cost": {
-          "cache_read": 0.13,
-          "input": 0.1307,
+          "cache_read": 0.3,
+          "input": 0.3,
           "output": 4.4
         },
         "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
@@ -197653,7 +197686,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -197699,7 +197732,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -203081,15 +203114,16 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen4-35b-a3b",
         "cost": {
-          "input": 0.06,
-          "output": 0.36
+          "cache_read": 0.005,
+          "input": 0.05,
+          "output": 0.3
         },
         "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
         "family": "qwen",
         "id": "qwen4-35b-a3b",
         "last_updated": "2026-12-04",
         "limit": {
-          "context": 991808,
+          "context": 1048576,
           "output": 262144
         },
         "modalities": {
@@ -208638,7 +208672,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "azure/gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -208684,7 +208718,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "azure/gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -211829,6 +211863,38 @@
         ],
         "release_date": "2026-08-14",
         "structured_output": false,
+        "temperature": true,
+        "tool_call": true
+      },
+      "consensusprotocol/qwen4-35b-a3b": {
+        "attachment": false,
+        "canonical_model_id": "alibaba/qwen4-35b-a3b",
+        "cost": {
+          "cache_read": 0.005,
+          "input": 0.05,
+          "output": 0.3
+        },
+        "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+        "family": "qwen",
+        "id": "consensusprotocol/qwen4-35b-a3b",
+        "last_updated": "2026-12-04",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Qwen4 35B A3B (consensusprotocol)",
+        "open_weights": true,
+        "reasoning": false,
+        "release_date": "2026-12-04",
+        "structured_output": true,
         "temperature": true,
         "tool_call": true
       },
@@ -219781,7 +219847,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "openai/gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -219827,7 +219893,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "openai/gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -229564,7 +229630,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "auto/openai/gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -229610,7 +229676,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "auto/openai/gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -236813,7 +236879,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "openai/gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -236860,7 +236926,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "openai/gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -253790,6 +253856,50 @@
         "structured_output": true,
         "tool_call": true
       },
+      "astorias/kimi-k3.1-pro-uncensored:non-zdr": {
+        "attachment": true,
+        "cost": {
+          "cache_read": 0.3,
+          "input": 1.8,
+          "output": 12
+        },
+        "description": "The non-zero-retention option for Astorias' uncensored Kimi K3.1 Pro checkpoint. It is separate from the zero-retention offering and cannot serve requests that require zero data retention. It always reasons, with low to max effort, and supports tool calling, structured output and image input. Context and output limits are supplier-stated: supplier email + ZDR row (same model per supplier). This non-ZDR deployment passed a test with 899,107 input tokens; the full 1M context and maximum output were not tested.",
+        "family": "kimi-pro",
+        "id": "astorias/kimi-k3.1-pro-uncensored:non-zdr",
+        "last_updated": "2026-12-06",
+        "limit": {
+          "context": 1048576,
+          "input": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Kimi K3.1 Pro Uncensored (Astorias, Non-ZDR)",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-06",
+        "structured_output": true,
+        "tool_call": true
+      },
       "auto-model": {
         "attachment": false,
         "cost": {
@@ -257671,7 +257781,8 @@
         "modalities": {
           "input": [
             "text",
-            "image"
+            "image",
+            "pdf"
           ],
           "output": [
             "text"
@@ -259271,15 +259382,16 @@
       },
       "liquid/lfm-2.5-24b-a2b": {
         "attachment": false,
+        "canonical_model_id": "liquid/lfm2.5-24b-a2b",
         "cost": {
           "cache_read": 0.025,
           "input": 0.05,
           "output": 0.7
         },
-        "description": "Liquid AI's text-only mixture-of-experts model for reasoning and tool-using agents, with 24B total and 2.45B active parameters. It always thinks before answering and supports structured output. Pair it with retrieval for knowledge-heavy tasks. Open weights use the LFM Open License v1.0, with a $10M annual-revenue commercial threshold; hosted API use is subject to separate service terms that permit retention and use of prompts and responses for model training.",
+        "description": "Efficient open Liquid MoE reasoning model for on-device agents and tool calling",
         "family": "lfm",
         "id": "liquid/lfm-2.5-24b-a2b",
-        "last_updated": "2026-10-14",
+        "last_updated": "2026-10-13",
         "limit": {
           "context": 128000,
           "input": 128000,
@@ -259294,11 +259406,12 @@
           ]
         },
         "name": "LFM2.5 24B A2B",
-        "open_weights": false,
+        "open_weights": true,
         "reasoning": true,
         "reasoning_options": [],
-        "release_date": "2026-10-14",
+        "release_date": "2026-10-13",
         "structured_output": true,
+        "temperature": true,
         "tool_call": true
       },
       "longcat-2.0": {
@@ -261680,8 +261793,8 @@
         "knowledge": "2025-01",
         "last_updated": "2026-04-20",
         "limit": {
-          "context": 262144,
-          "input": 262144,
+          "context": 256000,
+          "input": 256000,
           "output": 65536
         },
         "modalities": {
@@ -261716,8 +261829,8 @@
         "knowledge": "2025-01",
         "last_updated": "2026-04-20",
         "limit": {
-          "context": 262144,
-          "input": 262144,
+          "context": 256000,
+          "input": 256000,
           "output": 65536
         },
         "modalities": {
@@ -262978,7 +263091,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "openai/gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -263025,7 +263138,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "openai/gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -265152,6 +265265,49 @@
         "temperature": false,
         "tool_call": false
       },
+      "orca/orcacyber-ergo-1.0": {
+        "attachment": false,
+        "cost": {
+          "cache_read": 0.054,
+          "input": 1.5,
+          "output": 4.5
+        },
+        "description": "An OrcaCyber model built on Amazon Ergo 1.0 for authorized security research, vulnerability analysis, code auditing, and tool use. Accepts text input, with reasoning kept enabled. Supports a 1,048,576-token context window and up to 131,072 output tokens. Offensive work is permitted only within an authorized security engagement.",
+        "family": "ergo",
+        "id": "orca/orcacyber-ergo-1.0",
+        "last_updated": "2026-12-03",
+        "limit": {
+          "context": 1048064,
+          "input": 1048064,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "OrcaCyber Ergo 1.0",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-03",
+        "structured_output": true,
+        "tool_call": true
+      },
       "orca/orcacyber-flash-1.0": {
         "attachment": true,
         "cost": {
@@ -267060,9 +267216,9 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen3.5-27b",
         "cost": {
-          "cache_read": 0.02,
-          "input": 0.2,
-          "output": 1.75
+          "cache_read": 0.018,
+          "input": 0.18,
+          "output": 1.5
         },
         "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
         "family": "qwen",
@@ -267096,9 +267252,9 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen3.5-27b",
         "cost": {
-          "cache_read": 0.02,
-          "input": 0.2,
-          "output": 1.75
+          "cache_read": 0.018,
+          "input": 0.18,
+          "output": 1.5
         },
         "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
         "family": "qwen",
@@ -268033,9 +268189,9 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen3.8-27b",
         "cost": {
-          "cache_read": 0.00234,
-          "input": 0.0234,
-          "output": 0.75
+          "cache_read": 0.04,
+          "input": 0.15,
+          "output": 0.7
         },
         "description": "Dense 27B vision-language model for coding, agent tasks, and image and video understanding",
         "family": "qwen",
@@ -268496,9 +268652,9 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen3.8-27b",
         "cost": {
-          "cache_read": 0.00234,
-          "input": 0.0234,
-          "output": 0.75
+          "cache_read": 0.04,
+          "input": 0.15,
+          "output": 0.7
         },
         "description": "Dense 27B vision-language model for coding, agent tasks, and image and video understanding",
         "family": "qwen",
@@ -269925,49 +270081,6 @@
           }
         ],
         "release_date": "2026-11-16",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": true
-      },
-      "tencent/hy4-preview": {
-        "attachment": false,
-        "canonical_model_id": "tencent/hy4-preview",
-        "cost": {
-          "cache_read": 0.0378,
-          "input": 0.7506,
-          "output": 2.2509
-        },
-        "description": "A next-generation productivity model with significantly enhanced Agent and complex task execution capabilities.",
-        "family": "hy",
-        "id": "tencent/hy4-preview",
-        "last_updated": "2026-08-28",
-        "limit": {
-          "context": 1048576,
-          "input": 1048576,
-          "output": 64000
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Tencent Hy4 Preview",
-        "open_weights": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "none",
-              "low",
-              "high"
-            ]
-          }
-        ],
-        "release_date": "2026-08-28",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -274511,7 +274624,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "openai/gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -274557,7 +274670,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "openai/gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -278892,7 +279005,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -278943,7 +279056,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -286217,9 +286330,9 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen3.8-27b",
         "cost": {
-          "cache_read": 0.002738,
-          "input": 0.027378,
-          "output": 0.8775
+          "cache_read": 0.0468,
+          "input": 0.1755,
+          "output": 0.819
         },
         "description": "Dense 27B vision-language model for coding, agent tasks, and image and video understanding",
         "family": "qwen",
@@ -286346,8 +286459,8 @@
         "attachment": true,
         "canonical_model_id": "zhipuai/glm-5.3-flash",
         "cost": {
-          "input": 0.0546,
-          "output": 0.2392
+          "input": 0.0845,
+          "output": 0.312
         },
         "description": "Native multimodal GLM model for efficient coding and long-horizon agent tasks",
         "family": "glm-flash",
@@ -289261,7 +289374,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "openai/gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 256000,
@@ -289310,7 +289423,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "openai/gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -293578,7 +293691,7 @@
         },
         "family": "gpt-mini",
         "id": "gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -293640,7 +293753,7 @@
         },
         "family": "gpt-nano",
         "id": "gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -299094,7 +299207,7 @@
         "description": "Compact GPT model for low-latency assistance and high-volume workloads",
         "family": "gpt-nano",
         "id": "gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -304793,6 +304906,7 @@
           }
         ],
         "release_date": "2026-08-28",
+        "status": "deprecated",
         "temperature": true,
         "tool_call": true
       },
@@ -308160,9 +308274,9 @@
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-v3.2",
         "cost": {
-          "cache_read": 0.14,
-          "input": 0.259,
-          "output": 0.8
+          "cache_read": 0.028,
+          "input": 0.28,
+          "output": 0.42
         },
         "description": "DeepSeek chat model for instruction following, coding, and analysis",
         "family": "deepseek",
@@ -308171,7 +308285,7 @@
         "last_updated": "2025-12-01",
         "limit": {
           "context": 163840,
-          "output": 64000
+          "output": 65536
         },
         "modalities": {
           "input": [
@@ -308414,8 +308528,8 @@
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-v4-pro-0813",
         "cost": {
-          "cache_read": 0.13,
-          "input": 0.1307,
+          "cache_read": 0.3,
+          "input": 0.3,
           "output": 4.4
         },
         "description": "DeepSeek V4 Pro snapshot with million-token context and support for thinking and non-thinking modes",
@@ -309984,9 +310098,8 @@
         "attachment": true,
         "canonical_model_id": "google/gemma-3-27b-it",
         "cost": {
-          "cache_read": 0.04,
           "input": 0.08,
-          "output": 0.45
+          "output": 0.16
         },
         "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
         "family": "gemma",
@@ -309995,7 +310108,7 @@
         "last_updated": "2025-03-12",
         "limit": {
           "context": 131072,
-          "output": 131072
+          "output": 16384
         },
         "modalities": {
           "input": [
@@ -310662,6 +310775,7 @@
       },
       "liquid/lfm-3-1.7b": {
         "attachment": false,
+        "canonical_model_id": "liquid/lfm3-1.7b",
         "cost": {
           "cache_read": 0.02,
           "input": 0.08,
@@ -310670,7 +310784,7 @@
         "description": "Reasoning model for deliberate analysis, multi-step problem solving, and tool use",
         "family": "lfm",
         "id": "liquid/lfm-3-1.7b",
-        "last_updated": "2026-11-06",
+        "last_updated": "2026-10-27",
         "limit": {
           "context": 262144,
           "output": 8192
@@ -310687,13 +310801,14 @@
         "open_weights": true,
         "reasoning": true,
         "reasoning_options": [],
-        "release_date": "2026-11-06",
+        "release_date": "2026-10-27",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
       },
       "liquid/lfm-3-1.7b:free": {
         "attachment": false,
+        "canonical_model_id": "liquid/lfm3-1.7b",
         "cost": {
           "input": 0,
           "output": 0
@@ -310701,7 +310816,7 @@
         "description": "Free provider route for experiments, demos, and cost-sensitive chat workloads",
         "family": "lfm-free",
         "id": "liquid/lfm-3-1.7b:free",
-        "last_updated": "2026-11-06",
+        "last_updated": "2026-10-27",
         "limit": {
           "context": 262144,
           "output": 8192
@@ -310718,7 +310833,7 @@
         "open_weights": true,
         "reasoning": true,
         "reasoning_options": [],
-        "release_date": "2026-11-06",
+        "release_date": "2026-10-27",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -313226,7 +313341,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "openai/gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -313274,7 +313389,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "openai/gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -317071,9 +317186,9 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen3.5-9b",
         "cost": {
-          "cache_read": 0.0765,
-          "input": 0.085,
-          "output": 0.125
+          "cache_read": 0.075,
+          "input": 0.083,
+          "output": 0.122
         },
         "description": "Qwen instruction model for multilingual chat, reasoning, and tool use",
         "family": "qwen",
@@ -317292,9 +317407,9 @@
         "attachment": true,
         "canonical_model_id": "alibaba/qwen3.6-35b-a3b",
         "cost": {
-          "cache_read": 0.104,
-          "input": 0.116,
-          "output": 0.867
+          "cache_read": 0.105,
+          "input": 0.117,
+          "output": 0.875
         },
         "description": "Open multimodal Qwen MoE for local agents that need vision, audio, and code",
         "family": "qwen",
@@ -320468,8 +320583,8 @@
         "canonical_model_id": "zhipuai/glm-5.3-flash",
         "cost": {
           "cache_read": 0.03,
-          "input": 0.15,
-          "output": 0.5
+          "input": 0.0356,
+          "output": 0.0815
         },
         "description": "GLM vision model for visual reasoning, documents, and multimodal agents",
         "family": "glm-flash",
@@ -321053,8 +321168,8 @@
       "~deepseek/deepseek-pro-latest": {
         "attachment": false,
         "cost": {
-          "cache_read": 0.13,
-          "input": 0.1307,
+          "cache_read": 0.3,
+          "input": 0.3,
           "output": 4.4
         },
         "description": "Flagship DeepSeek model for coding, reasoning, and agentic work",
@@ -327602,7 +327717,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "openai/gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -327648,7 +327763,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "openai/gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -334401,7 +334516,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "openai/gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -340247,7 +340362,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "openai/gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -340292,7 +340407,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "openai/gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -344582,7 +344697,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "openai/gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -344626,7 +344741,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "openai/gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -347006,7 +347121,7 @@
         "description": "Compact GPT model for low-latency assistance and high-volume workloads",
         "family": "gpt-mini",
         "id": "gpt-5-mini",
-        "knowledge": "2024-09-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 200000,
@@ -355088,7 +355203,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "gpt-5-mini@eu",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 200000,
@@ -355134,7 +355249,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "gpt-5-nano@eu",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 200000,
@@ -362696,8 +362811,8 @@
         "id": "GLM-5.3",
         "last_updated": "2026-08-14",
         "limit": {
-          "context": 131072,
-          "output": 131072
+          "context": 1048576,
+          "output": 1048576
         },
         "modalities": {
           "input": [
@@ -364289,7 +364404,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -364335,7 +364450,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -372124,7 +372239,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "openai-gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 272000,
@@ -372171,7 +372286,7 @@
         "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
         "family": "gpt-nano",
         "id": "openai-gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 272000,
@@ -381568,8 +381683,7 @@
           "input": [
             "text",
             "image",
-            "video",
-            "pdf"
+            "video"
           ],
           "output": [
             "text"
@@ -382464,8 +382578,7 @@
           "input": [
             "text",
             "image",
-            "video",
-            "pdf"
+            "video"
           ],
           "output": [
             "text"
@@ -383271,8 +383384,7 @@
           "input": [
             "text",
             "image",
-            "video",
-            "pdf"
+            "video"
           ],
           "output": [
             "text"
@@ -414502,7 +414614,7 @@
         },
         "family": "gpt-mini",
         "id": "openai/gpt-5-mini",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -414549,7 +414661,7 @@
         "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
         "family": "gpt-mini",
         "id": "openai/gpt-5-mini-fast",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -414612,7 +414724,7 @@
         },
         "family": "gpt-nano",
         "id": "openai/gpt-5-nano",
-        "knowledge": "2024-05-30",
+        "knowledge": "2024-05-31",
         "last_updated": "2025-08-07",
         "limit": {
           "context": 400000,
@@ -420053,9 +420165,8 @@
         "attachment": true,
         "canonical_model_id": "subquadratic/subq-savant-1.4",
         "cost": {
-          "cache_read": 0.01,
-          "input": 0.1,
-          "output": 0.5
+          "input": 0,
+          "output": 0
         },
         "description": "Subquadratic's long-context reasoning model that reads up to 4M tokens in one request, with tool calling, structured outputs, and image and PDF input",
         "family": "subq-savant",
